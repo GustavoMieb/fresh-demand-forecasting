@@ -1,20 +1,19 @@
 # Fresh demand forecasting: from model accuracy to ordering decisions
 
-Gustavo Mier Basilio · Python, scikit-learn, LightGBM, pandas, NumPy
+[![Live demo](https://img.shields.io/badge/live_demo-open-eb6834)](https://gustavomieb.github.io/fresh-demand-forecasting/) ![Python 3.11](https://img.shields.io/badge/python-3.11-3776ab?logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.2-f7931e?logo=scikitlearn&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-4.6-2f6f4f) ![License: MIT](https://img.shields.io/badge/license-MIT-59636e)
+
+**Gustavo Mier Basilio**
 
 Every night a grocery store has to decide how much fresh produce to order for tomorrow. Order too little and customers
 leave empty-handed; order too much and it rots. I built an end-to-end pipeline that forecasts next-day sales for
 **50,000 store-product series** (FreshRetailNet-50K, 898 stores in 18 cities) and then runs every forecast through an
 inventory simulator to see what it actually does on the shelf.
 
-**[Live demo](https://gustavomieb.github.io/fresh-demand-forecasting/)** · [Notebook walkthrough](notebooks/recorrido_del_proyecto.ipynb) · [Resumen en español](#resumen-en-español)
-
-![Stockout vs. surplus frontier](reports/figures/fig06_frontera_faltante_excedente.png)
+![Stockouts vs. surplus for every model and safety factor](reports/readme/frontier.png)
 
 ## Results
 
-- **26 % lower forecast error** than a seasonal baseline on a held-out blind test week (WAPE 0.39 to 0.29). LightGBM
-  with L1 loss wins on MAE and WAPE; Ridge wins on RMSE and R².
+- **26 % lower forecast error** than a seasonal baseline on a held-out blind test week (WAPE 0.39 to 0.29).
 - **A better forecast is not enough.** Ordering exactly what the best model predicts still leaves about 16 % of demand
   unmet, and all five models land between 15 % and 17 %.
 - **Stockouts below 5 % on the blind test** (4.3 to 4.65 %, down from about 16 %), by ordering above the forecast with
@@ -23,8 +22,31 @@ inventory simulator to see what it actually does on the shelf.
   (Spearman 0.82 to 0.96) but not the ranking by stockouts (0.04 to 0.11), so picking a model by accuracy alone says
   little about how often the shelf will be empty.
 
+![Forecast error by model on the blind test week](reports/readme/model_error.png)
+
+| Model | MAE | RMSE | R² | WAPE | Bias |
+|---|---:|---:|---:|---:|---:|
+| Seasonal baseline (t-7) | 0.478 | 0.797 | 0.854 | 0.387 | -0.5% |
+| Linear regression | 0.364 | 0.617 | 0.912 | 0.294 | -4.5% |
+| Ridge | 0.361 | **0.602** | **0.917** | 0.292 | -2.8% |
+| Random Forest | 0.359 | 0.638 | 0.906 | 0.290 | -3.2% |
+| LightGBM (L2 loss) | 0.359 | 0.631 | 0.909 | 0.290 | -3.9% |
+| LightGBM (L1 loss) | **0.354** | 0.645 | 0.904 | **0.286** | -6.0% |
+
+*Blind test week (2024-06-26 to 07-02), days without a recorded stockout. Each loss wins on its own metric: L1 on
+absolute error, Ridge on squared error.*
+
+![Stockouts and surplus of each selection rule on the blind test](reports/readme/blind_test.png)
+
 Sales are in normalized units (the dataset does not publish the scale), and inventory results come from a simulation
 with assumed shelf life (1 to 3 days), zero lead time and a fixed order rule.
+
+## Interactive demo
+
+[![Interactive demo: move the safety factor and watch stockouts and surplus change](reports/readme/demo.png)](https://gustavomieb.github.io/fresh-demand-forecasting/)
+
+Move the safety factor, switch models and shelf life, and see stockouts and surplus update. Runs in the browser, no
+install needed (interface in Spanish).
 
 ## Why this problem is harder than it looks
 
@@ -33,12 +55,21 @@ When a product sells out, sales stop. Recorded sales are therefore a censored ve
 demand behind them. I kept that distinction explicit throughout: observed sales for evaluation, estimated demand only
 for training experiments, and simulated parameters clearly labeled as assumptions.
 
-## How it works
+## Pipeline
 
-**Data and EDA.** Downloads are checked by SHA256. I audited nulls, outliers (robust z-score; the spikes turned out to
-be real promotion demand and were kept), Spearman correlations and multicollinearity, and dropped variables that were
-unreliable (a discount field with two incompatible encodings of zero, a holiday flag that contradicts the official
-calendar) or unknowable at ordering time (same-day weather).
+```mermaid
+flowchart LR
+    A["Data<br/>SHA256 check, audit,<br/>stratified sample"] --> B["Features<br/>up to day t-1"]
+    B --> C["5 models<br/>+ seasonal baseline"]
+    C --> D["Inventory<br/>simulator"]
+    D --> E["Selection rules<br/>frozen before test"]
+    E --> F["Blind test week<br/>evaluated once"]
+```
+
+**Data and EDA.** I audited nulls, outliers (robust z-score; the spikes turned out to be real promotion demand and were
+kept), Spearman correlations and multicollinearity, and dropped variables that were unreliable (a discount field with
+two incompatible encodings of zero, a holiday flag that contradicts the official calendar) or unknowable at ordering
+time (same-day weather).
 
 **Sampling.** A stratified sample of 4,998 series (10 % per product category, seed 42), statistically similar to the
 full set on the variables measured (Kolmogorov-Smirnov 0.007 to 0.014).
@@ -74,19 +105,21 @@ python proyecto_final.py             # download, sample, EDA, features, models, 
 ```
 
 A clean run takes about 32 minutes on an 11-core Apple Silicon laptop, almost all of it model fitting. Each step
-caches its output in `data/interim/`; use `--paso <step>` to run one step or `--desde <step>` to resume.
+caches its output in `data/interim/`; use `--paso <step>` to run one step or `--desde <step>` to resume. The README
+figures are drawn from the output tables with `python reports/readme/make_readme_figures.py`.
 
 ```
 proyecto_final.py        pipeline entry point, one documented function per step
 src/                     data loading, EDA, features, models, evaluation, simulator, selection, demand correction
 notebooks/               guided walkthrough of the results
-reports/figures/         main figures
+reports/figures/         full set of figures (Spanish)
+reports/readme/          figures used in this README
 reports/tables/          every table the pipeline produces
 reports/demo/            interactive demo (static HTML, deployed with GitHub Pages)
 reports/*.md, *.json     frozen blind-test protocols and selections, verified by SHA256
 ```
 
-Code, comments and figures are in Spanish.
+Code and comments are in Spanish.
 
 ## Limitations
 
@@ -120,5 +153,4 @@ inventario para medir cuánto falta y cuánto caduca.
 - Con un factor de margen elegido solo con validación, el faltante simulado en la prueba ciega bajó a menos de 5 %.
 - Partición temporal sin fuga de información y reglas de selección congeladas con SHA256 antes de abrir la prueba.
 
-Proyecto final de Aprendizaje Automático, Licenciatura en Ciencia de Datos. Para ejecutarlo: Python 3.11,
-`pip install -r requirements.txt` y `python proyecto_final.py`.
+Para ejecutarlo: Python 3.11, `pip install -r requirements.txt` y `python proyecto_final.py`.
