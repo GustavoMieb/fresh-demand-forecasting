@@ -1,0 +1,13 @@
+# Requiere Python 3.11: scikit-learn 1.2.2 no se instala en Python 3.12 o superior.
+# Versiones fijas para reproducir exactamente las cifras (probado en macOS y Windows con Python 3.11).
+# Uso: pip install -r requirements.txt y luego python proyecto_final.py (unos 30 minutos o más, según el equipo;
+# ~3 GB de RAM libres e internet la primera vez para descargar los datos).
+numpy==1.26.4
+pandas==2.1.4
+pyarrow==14.0.2
+scipy==1.11.4
+scikit-learn==1.2.2
+joblib==1.6.0          # dependencia de scikit-learn
+threadpoolctl==3.8.0   # dependencia de scikit-learn
+lightgbm==4.6.0        # usar 4.6.0: la 4.7.0 falla en Windows (access violation al asignar etiquetas)
+matplotlib==3.8.0

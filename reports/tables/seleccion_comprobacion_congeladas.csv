@@ -1,0 +1,25 @@
+m,objetivo,criterio,reproducida,congelada,candidatoReproducido,candidatoCongelado,difMaxTasasValidacion,coincide
+1,excedente,Por precisión,LGBM-L1 (con act.) ×1.40,LGBM-L1 (con act.) ×1.40,218,218,0.0,True
+1,excedente,Mejor modelo tal cual (k = 1),LGBM-L1 (con act.) ×1.00,LGBM-L1 (con act.) ×1.00,198,198,0.0,True
+1,excedente,Por cuantil,LGBM-q0.90 (con act.),LGBM-q0.90 (con act.),227,227,1.3877787807814457e-17,True
+1,excedente,Por decisión,LGBM-L2 (con act.) ×1.34,LGBM-L2 (con act.) ×1.34,151,151,0.0,True
+1,caducidad,Por precisión,LGBM-L1 (con act.) ×1.40,LGBM-L1 (con act.) ×1.40,218,218,0.0,True
+1,caducidad,Mejor modelo tal cual (k = 1),LGBM-L1 (con act.) ×1.00,LGBM-L1 (con act.) ×1.00,198,198,0.0,True
+1,caducidad,Por cuantil,LGBM-q0.90 (con act.),LGBM-q0.90 (con act.),227,227,1.3877787807814457e-17,True
+1,caducidad,Por decisión,LGBM-L2 (con act.) ×1.34,LGBM-L2 (con act.) ×1.34,151,151,0.0,True
+2,excedente,Por precisión,LGBM-L1 (con act.) ×1.40,LGBM-L1 (con act.) ×1.40,218,218,0.0,True
+2,excedente,Mejor modelo tal cual (k = 1),LGBM-L1 (con act.) ×1.00,LGBM-L1 (con act.) ×1.00,198,198,0.0,True
+2,excedente,Por cuantil,LGBM-q0.90 (con act.),LGBM-q0.90 (con act.),227,227,1.3877787807814457e-17,True
+2,excedente,Por decisión,LGBM-L2 (con act.) ×1.34,LGBM-L2 (con act.) ×1.34,151,151,0.0,True
+2,caducidad,Por precisión,LGBM-L1 (con act.) ×1.40,LGBM-L1 (con act.) ×1.40,218,218,0.0,True
+2,caducidad,Mejor modelo tal cual (k = 1),LGBM-L1 (con act.) ×1.00,LGBM-L1 (con act.) ×1.00,198,198,0.0,True
+2,caducidad,Por cuantil,LGBM-q0.90 (con act.),LGBM-q0.90 (con act.),227,227,1.3877787807814457e-17,True
+2,caducidad,Por decisión,LGBM-L1 (con act.) ×1.40,LGBM-L1 (con act.) ×1.40,218,218,0.0,True
+3,excedente,Por precisión,LGBM-L1 (con act.) ×1.40,LGBM-L1 (con act.) ×1.40,218,218,0.0,True
+3,excedente,Mejor modelo tal cual (k = 1),LGBM-L1 (con act.) ×1.00,LGBM-L1 (con act.) ×1.00,198,198,0.0,True
+3,excedente,Por cuantil,LGBM-q0.90 (con act.),LGBM-q0.90 (con act.),227,227,2.7755575615628914e-17,True
+3,excedente,Por decisión,LGBM-L2 (con act.) ×1.34,LGBM-L2 (con act.) ×1.34,151,151,0.0,True
+3,caducidad,Por precisión,LGBM-L1 (con act.) ×1.40,LGBM-L1 (con act.) ×1.40,218,218,0.0,True
+3,caducidad,Mejor modelo tal cual (k = 1),LGBM-L1 (con act.) ×1.00,LGBM-L1 (con act.) ×1.00,198,198,0.0,True
+3,caducidad,Por cuantil,LGBM-q0.90 (con act.),LGBM-q0.90 (con act.),227,227,2.7755575615628914e-17,True
+3,caducidad,Por decisión,LGBM-L1 (con act.) ×1.40,LGBM-L1 (con act.) ×1.40,218,218,0.0,True

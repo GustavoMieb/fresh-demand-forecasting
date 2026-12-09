@@ -1,0 +1,7 @@
+m,magnitud,diferencia,ic95Inf,ic95Sup,replicasNaN,lectura,diferenciaValidacion,nota
+1,k al 5 %,-0.09901293590153215,-0.11208868451586189,-0.08612426172616305,0,distinguible bajo el bootstrap por series,-0.11891867531515943,"descriptivo, no se usa para elegir nada"
+1,excedente al 5 %,-0.003766084596158348,-0.013829106880888195,0.006776682958487129,0,no distinguible de cero,-0.007429780447458456,"descriptivo, no se usa para elegir nada"
+2,k al 5 %,-0.07695511267475319,-0.09229247481576397,-0.06336526943612326,0,distinguible bajo el bootstrap por series,-0.09294335957089239,"descriptivo, no se usa para elegir nada"
+2,excedente al 5 %,0.002304362873709359,-0.0015887271246470959,0.006406727785515952,0,no distinguible de cero,0.003628962573441738,"descriptivo, no se usa para elegir nada"
+3,k al 5 %,-0.06721352601399011,-0.08098188551258735,-0.0516301757597364,0,distinguible bajo el bootstrap por series,-0.0828725500754488,"descriptivo, no se usa para elegir nada"
+3,excedente al 5 %,-0.0013814473322630166,-0.004611572428689523,0.0022347638860362225,0,no distinguible de cero,0.0009720108395573634,"descriptivo, no se usa para elegir nada"

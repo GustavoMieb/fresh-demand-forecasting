@@ -1,0 +1,22 @@
+m,grupo,criterio,configuracion,series,faltanteMedianaSeries,propSeriesFaltante<=5%,excedenteMedianaSeries,nota
+1,original,por precisión,LGBM-L1 (con act.) ×1.40,2947,0.012435178911049422,0.666440447913132,0.4137569869838439,análisis secundario posterior: la prueba ciega ya se había usado
+1,original,mejor modelo tal cual (k = 1),LGBM-L1 (con act.) ×1.00,2947,0.1528673455390971,0.17882592466915506,0.1395656860413563,análisis secundario posterior: la prueba ciega ya se había usado
+1,original,por cuantil,LGBM-q0.90 (con act.),2947,0.0,0.831693247370207,0.5739626021997666,análisis secundario posterior: la prueba ciega ya se había usado
+1,original,por decisión,LGBM-L2 (con act.) ×1.34,2947,0.0217928474396888,0.6375975568374618,0.40145925895871465,análisis secundario posterior: la prueba ciega ya se había usado
+1,corregido,por precisión,LGBM-L1 (con act.) ×1.28 [corregido],2947,0.01731396056542119,0.654903291482864,0.40479809569663977,análisis secundario posterior: la prueba ciega ya se había usado
+1,corregido,por cuantil,LGBM-q0.90 (con act.) [corregido],2947,0.0,0.8934509670851714,0.7863343318361119,análisis secundario posterior: la prueba ciega ya se había usado
+1,corregido,por decisión,LGBM-L1 (con act.) ×1.28 [corregido],2947,0.01731396056542119,0.654903291482864,0.40479809569663977,análisis secundario posterior: la prueba ciega ya se había usado
+2,original,por precisión,LGBM-L1 (con act.) ×1.40,2040,0.007706310594130964,0.6764705882352942,0.12532527569546054,análisis secundario posterior: la prueba ciega ya se había usado
+2,original,mejor modelo tal cual (k = 1),LGBM-L1 (con act.) ×1.00,2040,0.14823024557344372,0.2053921568627451,0.018837058432607523,análisis secundario posterior: la prueba ciega ya se había usado
+2,original,por cuantil,LGBM-q0.90 (con act.),2040,0.0,0.846078431372549,0.18861146610344717,análisis secundario posterior: la prueba ciega ya se había usado
+2,original,por decisión,LGBM-L2 (con act.) ×1.34,2040,0.015944572076325367,0.663235294117647,0.12102129656043947,análisis secundario posterior: la prueba ciega ya se había usado
+2,corregido,por precisión,LGBM-L1 (con act.) ×1.32 [corregido],2040,0.005858349327490829,0.6955882352941176,0.12711241523333872,análisis secundario posterior: la prueba ciega ya se había usado
+2,corregido,por cuantil,LGBM-q0.90 (con act.) [corregido],2040,0.0,0.8921568627450981,0.26531154001081736,análisis secundario posterior: la prueba ciega ya se había usado
+2,corregido,por decisión,LGBM-L1 (con act.) ×1.32 [corregido],2040,0.005858349327490829,0.6955882352941176,0.12711241523333872,análisis secundario posterior: la prueba ciega ya se había usado
+3,original,por precisión,LGBM-L1 (con act.) ×1.40,1305,0.005734917676226345,0.6743295019157088,0.09599715599686735,análisis secundario posterior: la prueba ciega ya se había usado
+3,original,mejor modelo tal cual (k = 1),LGBM-L1 (con act.) ×1.00,1305,0.15241567980545687,0.2053639846743295,0.006326103333483368,análisis secundario posterior: la prueba ciega ya se había usado
+3,original,por cuantil,LGBM-q0.90 (con act.),1305,0.0,0.8360153256704981,0.14727033053421237,análisis secundario posterior: la prueba ciega ya se había usado
+3,original,por decisión,LGBM-L2 (con act.) ×1.34,1305,0.015779406409145397,0.6620689655172414,0.09594775202179834,análisis secundario posterior: la prueba ciega ya se había usado
+3,corregido,por precisión,LGBM-L1 (con act.) ×1.32 [corregido],1305,0.0069935787828237905,0.6758620689655173,0.09200090693928398,análisis secundario posterior: la prueba ciega ya se había usado
+3,corregido,por cuantil,LGBM-q0.90 (con act.) [corregido],1305,0.0,0.8934865900383142,0.18440295652127,análisis secundario posterior: la prueba ciega ya se había usado
+3,corregido,por decisión,LGBM-L1 (con act.) ×1.32 [corregido],1305,0.0069935787828237905,0.6758620689655173,0.09200090693928398,análisis secundario posterior: la prueba ciega ya se había usado

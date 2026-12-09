@@ -1,0 +1,57 @@
+analisis,conjunto,metrica,mejor,valorMejor,segundo,valorSegundo,nota
+principal,entrenamiento,MAE,lgbm_l1,0.27898877558260815,lgbm_l2,0.2879766153088086,
+principal,entrenamiento,MSE,lgbm_l2,0.1958156320388988,rf,0.2154874461811694,
+principal,entrenamiento,RMSE,lgbm_l2,0.4425106010469114,rf,0.4642062539229404,
+principal,entrenamiento,WAPE,lgbm_l1,0.2832972246811011,lgbm_l2,0.2924238644356714,
+principal,entrenamiento,sesgo,lgbm_l2,-0.006658188954200837,ridge,-0.006814031104143698,
+principal,entrenamiento,R2,lgbm_l2,0.8796000120860581,rf,0.8675045212393202,
+principal,entrenamiento,R2serieMediana,lgbm_l1,0.15638768708176692,rf,0.1403548464274449,
+principal,validacion,MAE,lgbm_l1,0.32672967439108347,rf,0.3279722056740555,
+principal,validacion,MSE,ridge,0.2795650492072417,rf,0.2798031204741642,
+principal,validacion,RMSE,ridge,0.528739112613434,rf,0.5289641958338619,
+principal,validacion,WAPE,lgbm_l1,0.30462923600326114,rf,0.3057877207847471,
+principal,validacion,sesgo,lgbm_l2,-0.009394492025977712,rf,-0.012465096240432183,
+principal,validacion,R2,ridge,0.8900555821065804,rf,0.8899619559292984,
+principal,validacion,R2serieMediana,rf,-0.062361775750160886,lgbm_l1,-0.06774379616231951,
+principal,entrenamientoFinal,MAE,lgbm_l1,0.2793272800125759,rf,0.29375274637217524,
+principal,entrenamientoFinal,MSE,lgbm_l2,0.21200462562636804,lgbm_l1,0.21856941945880484,
+principal,entrenamientoFinal,RMSE,lgbm_l2,0.4604396004107032,lgbm_l1,0.46751408477050704,
+principal,entrenamientoFinal,WAPE,lgbm_l1,0.2747008847179099,rf,0.2888874273687816,
+principal,entrenamientoFinal,sesgo,ridge,-0.00684964747449982,lgbm_l2,-0.006908356970626642,
+principal,entrenamientoFinal,R2,lgbm_l2,0.8908840664622246,lgbm_l1,0.8875052552433986,
+principal,entrenamientoFinal,R2serieMediana,lgbm_l1,0.19618774097999875,rf,0.17074244573784708,
+principal,prueba,MAE,lgbm_l1,0.3539047743370889,rf,0.3585501422707109,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+principal,prueba,MSE,ridge,0.3624966508537635,ols,0.38081982358757666,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+principal,prueba,RMSE,ridge,0.6020769476186275,ols,0.6171060067667278,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+principal,prueba,WAPE,lgbm_l1,0.2862055894722684,rf,0.2899623352529611,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+principal,prueba,sesgo,ridge,-0.027914101444577382,rf,-0.03194594538993129,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+principal,prueba,R2,ridge,0.9166566714593807,ols,0.912443903695971,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+principal,prueba,R2serieMediana,lgbm_l1,-0.24422343018713843,rf,-0.25972732068351556,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+complementario,entrenamiento,MAE,lgbm_l1,0.30281457069157175,lgbm_l2,0.3103673092591521,
+complementario,entrenamiento,MSE,lgbm_l2,0.26710868728020487,rf,0.3179506591120109,
+complementario,entrenamiento,RMSE,lgbm_l2,0.5168255869054906,rf,0.5638711369736981,
+complementario,entrenamiento,WAPE,lgbm_l1,0.29503956945902576,lgbm_l2,0.302398385549435,
+complementario,entrenamiento,sesgo,ridge,2.684557071579727e-05,ols,6.693385218028713e-05,
+complementario,entrenamiento,R2,lgbm_l2,0.8799889008801951,rf,0.8571457616956113,
+complementario,entrenamiento,R2serieMediana,lgbm_l1,0.20125970204725302,rf,0.1819966452838066,
+complementario,validacion,MAE,lgbm_l1,0.34701329753198457,rf,0.3484699491557101,
+complementario,validacion,MSE,rf,0.3579111258429666,ridge,0.3580326835133835,
+complementario,validacion,RMSE,rf,0.5982567390702478,ridge,0.5983583236768613,
+complementario,validacion,WAPE,lgbm_l1,0.3174182674450332,rf,0.31875068853080246,
+complementario,validacion,sesgo,rf,-0.010896295437151477,ridge,-0.012749905847531273,
+complementario,validacion,R2,rf,0.8722123405289186,ridge,0.872168939893756,
+complementario,validacion,R2serieMediana,rf,0.008986893017044417,lgbm_l2,0.001076425667667913,
+complementario,entrenamientoFinal,MAE,lgbm_l1,0.3024648914017218,rf,0.3190875921257126,
+complementario,entrenamientoFinal,MSE,lgbm_l2,0.2814556047538057,rf,0.3138848027710092,
+complementario,entrenamientoFinal,RMSE,lgbm_l2,0.530523896496478,rf,0.560254230480243,
+complementario,entrenamientoFinal,WAPE,lgbm_l1,0.287396431857611,rf,0.30319100839101387,
+complementario,entrenamientoFinal,sesgo,lgbm_l2,2.7425905876487242e-05,ridge,4.148622018240265e-05,
+complementario,entrenamientoFinal,R2,lgbm_l2,0.8843940731963132,rf,0.8710740062693874,
+complementario,entrenamientoFinal,R2serieMediana,lgbm_l1,0.23344214290626547,rf,0.20832051840293514,
+complementario,prueba,MAE,lgbm_l1,0.37661010728477157,lgbm_l2,0.380391819597382,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+complementario,prueba,MSE,ridge,0.4210135382759297,lgbm_l2,0.42713740732281297,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+complementario,prueba,RMSE,ridge,0.6488555604107356,lgbm_l2,0.6535575011602368,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+complementario,prueba,WAPE,lgbm_l1,0.3128652482405182,lgbm_l2,0.31600686961119595,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+complementario,prueba,sesgo,ridge,-0.005121670327411806,rf,-0.006731209824647319,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+complementario,prueba,R2,ridge,0.8850180718959303,lgbm_l2,0.8833455977200382,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+complementario,prueba,R2serieMediana,rf,-0.14108834778051793,lgbm_l1,-0.14268400104412038,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas

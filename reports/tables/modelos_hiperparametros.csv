@@ -1,0 +1,73 @@
+algoritmo,variante,corte,rejilla,elegido,perdidaValidacionInterna
+lgbm_l1,con_actividad,1,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=50, árboles=107",0.32623431567976463
+lgbm_l1,con_actividad,2,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=270",0.3247878368924099
+lgbm_l1,con_actividad,3,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=50, árboles=82",0.34792585905188106
+lgbm_l1,con_actividad,4,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=200, árboles=329",0.3291436163972932
+lgbm_l1,con_actividad,final,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=50, árboles=270",0.37981791324409797
+lgbm_l1,sin_actividad,1,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=196",0.33025202325273245
+lgbm_l1,sin_actividad,2,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=179",0.32939271457843183
+lgbm_l1,sin_actividad,3,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=63, minHoja=100, árboles=68",0.35030582787100767
+lgbm_l1,sin_actividad,4,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=587",0.3303242244383233
+lgbm_l2,con_actividad,1,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=63, minHoja=100, árboles=51",0.33060983485823364
+lgbm_l2,con_actividad,2,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=127, minHoja=200, árboles=36",0.34163172261857294
+lgbm_l2,con_actividad,3,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=50, árboles=62",0.36675381822131503
+lgbm_l2,con_actividad,4,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=129",0.3094903306952508
+lgbm_l2,con_actividad,final,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=143",0.42799209018515877
+lgbm_l2,sin_actividad,1,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=70",0.33334353575344094
+lgbm_l2,sin_actividad,2,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=63, minHoja=100, árboles=41",0.3475827410571505
+lgbm_l2,sin_actividad,3,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=50, árboles=42",0.3689864234289914
+lgbm_l2,sin_actividad,4,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=76",0.3146728658008951
+lgbm_q0.75,con_actividad,1,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=192",0.1361334999875985
+lgbm_q0.75,con_actividad,2,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=50, árboles=171",0.13373018004423437
+lgbm_q0.75,con_actividad,3,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=127",0.1477547969535793
+lgbm_q0.75,con_actividad,4,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=50, árboles=200",0.13729134281705319
+lgbm_q0.75,con_actividad,final,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=234",0.16103846052014342
+lgbm_q0.75,sin_actividad,1,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=50, árboles=71",0.1380288476800178
+lgbm_q0.75,sin_actividad,2,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=50, árboles=218",0.13690759165141714
+lgbm_q0.75,sin_actividad,3,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=50, árboles=155",0.14920275723306117
+lgbm_q0.75,sin_actividad,4,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=50, árboles=181",0.13818840881288447
+lgbm_q0.90,con_actividad,1,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=50, árboles=78",0.08130471190230532
+lgbm_q0.90,con_actividad,2,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=63, minHoja=100, árboles=81",0.07927381945697502
+lgbm_q0.90,con_actividad,3,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=248",0.0904139878217802
+lgbm_q0.90,con_actividad,4,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=50, árboles=317",0.08109063815758223
+lgbm_q0.90,con_actividad,final,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=137",0.09835218360877464
+lgbm_q0.90,sin_actividad,1,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=50, árboles=84",0.08262766220804207
+lgbm_q0.90,sin_actividad,2,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=275",0.0814404225885684
+lgbm_q0.90,sin_actividad,3,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=85",0.09225563241126328
+lgbm_q0.90,sin_actividad,4,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=63, minHoja=100, árboles=78",0.08286989174871062
+lgbm_q0.95,con_actividad,1,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=200, árboles=85",0.05116251443559142
+lgbm_q0.95,con_actividad,2,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=231",0.049717034888777684
+lgbm_q0.95,con_actividad,3,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=58",0.057863715113219166
+lgbm_q0.95,con_actividad,4,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=533",0.0503307925210078
+lgbm_q0.95,con_actividad,final,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=82",0.06383430798090872
+lgbm_q0.95,sin_actividad,1,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=93",0.05208545906730821
+lgbm_q0.95,sin_actividad,2,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=106",0.050983662156518395
+lgbm_q0.95,sin_actividad,3,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=15, minHoja=100, árboles=50",0.05872136201098218
+lgbm_q0.95,sin_actividad,4,"(num_leaves, min_data_in_leaf) ∈ {(15,100), (31,50), (31,200), (63,100), (63,300), (127,200)}; árboles por parada temprana (≤ 2000, 50 rondas)","hojas=31, minHoja=200, árboles=141",0.05177162525347169
+ols,con_actividad,1,sin hiperparámetros (mínimos cuadrados de norma mínima),rango 1411 de 1724 columnas,0.3594945895269341
+ols,con_actividad,2,sin hiperparámetros (mínimos cuadrados de norma mínima),rango 1411 de 1724 columnas,0.37703628806881423
+ols,con_actividad,3,sin hiperparámetros (mínimos cuadrados de norma mínima),rango 1411 de 1724 columnas,0.37465901650768624
+ols,con_actividad,4,sin hiperparámetros (mínimos cuadrados de norma mínima),rango 1411 de 1724 columnas,0.3239327645766224
+ols,con_actividad,final,sin hiperparámetros (mínimos cuadrados de norma mínima),sin hiperparámetros (rango 1411 de 1724),0.41325888099219205
+ols,sin_actividad,1,sin hiperparámetros (mínimos cuadrados de norma mínima),rango 1410 de 1723 columnas,0.3614561461710373
+ols,sin_actividad,2,sin hiperparámetros (mínimos cuadrados de norma mínima),rango 1410 de 1723 columnas,0.3805739159743075
+ols,sin_actividad,3,sin hiperparámetros (mínimos cuadrados de norma mínima),rango 1410 de 1723 columnas,0.3746519805485057
+ols,sin_actividad,4,sin hiperparámetros (mínimos cuadrados de norma mínima),rango 1410 de 1723 columnas,0.32462143684235545
+rf,con_actividad,1,"min_samples_leaf ∈ {20, 100} × max_features ∈ {0.3, 0.6}; 200 árboles, max_samples = 0.3","min_samples_leaf=20, max_features=0.6",0.3373222490287764
+rf,con_actividad,2,"min_samples_leaf ∈ {20, 100} × max_features ∈ {0.3, 0.6}; 200 árboles, max_samples = 0.3","min_samples_leaf=20, max_features=0.3",0.33840960261049313
+rf,con_actividad,3,"min_samples_leaf ∈ {20, 100} × max_features ∈ {0.3, 0.6}; 200 árboles, max_samples = 0.3","min_samples_leaf=20, max_features=0.6",0.35856107265801046
+rf,con_actividad,4,"min_samples_leaf ∈ {20, 100} × max_features ∈ {0.3, 0.6}; 200 árboles, max_samples = 0.3","min_samples_leaf=20, max_features=0.6",0.3093518557223503
+rf,con_actividad,final,"min_samples_leaf ∈ {20, 100} × max_features ∈ {0.3, 0.6}; 200 árboles, max_samples = 0.3","min_samples_leaf=20, max_features=0.6",0.4224754635263096
+rf,sin_actividad,1,"min_samples_leaf ∈ {20, 100} × max_features ∈ {0.3, 0.6}; 200 árboles, max_samples = 0.3","min_samples_leaf=20, max_features=0.6",0.33935266818187443
+rf,sin_actividad,2,"min_samples_leaf ∈ {20, 100} × max_features ∈ {0.3, 0.6}; 200 árboles, max_samples = 0.3","min_samples_leaf=20, max_features=0.3",0.3390503549326828
+rf,sin_actividad,3,"min_samples_leaf ∈ {20, 100} × max_features ∈ {0.3, 0.6}; 200 árboles, max_samples = 0.3","min_samples_leaf=20, max_features=0.6",0.35966139582442735
+rf,sin_actividad,4,"min_samples_leaf ∈ {20, 100} × max_features ∈ {0.3, 0.6}; 200 árboles, max_samples = 0.3","min_samples_leaf=20, max_features=0.6",0.3109359915330726
+ridge,con_actividad,1,"alpha ∈ {1, 10, 100, 1000, 10000}",alpha=1000,0.3532037389468643
+ridge,con_actividad,2,"alpha ∈ {1, 10, 100, 1000, 10000}",alpha=10000,0.36249628407289863
+ridge,con_actividad,3,"alpha ∈ {1, 10, 100, 1000, 10000}",alpha=10000,0.35026421891885684
+ridge,con_actividad,4,"alpha ∈ {1, 10, 100, 1000, 10000}",alpha=1000,0.3113653657910116
+ridge,con_actividad,final,"alpha ∈ {1, 10, 100, 1000, 10000}",alpha=1000,0.3998337395151979
+ridge,sin_actividad,1,"alpha ∈ {1, 10, 100, 1000, 10000}",alpha=1000,0.35461334831522023
+ridge,sin_actividad,2,"alpha ∈ {1, 10, 100, 1000, 10000}",alpha=10000,0.36474217764659006
+ridge,sin_actividad,3,"alpha ∈ {1, 10, 100, 1000, 10000}",alpha=10000,0.35086573092866463
+ridge,sin_actividad,4,"alpha ∈ {1, 10, 100, 1000, 10000}",alpha=1000,0.3123817303866442

@@ -1,0 +1,20 @@
+columna,tipoArrow,nulos,NaN,nulosEnElementos,NaNEnElementos,minimo,maximo,valoresDistintos
+city_id,int64,0,0,0,0,0.0,17.0,18.0
+store_id,int64,0,0,0,0,0.0,897.0,898.0
+management_group_id,int64,0,0,0,0,0.0,6.0,7.0
+first_category_id,int64,0,0,0,0,0.0,31.0,32.0
+second_category_id,int64,0,0,0,0,0.0,83.0,84.0
+third_category_id,int64,0,0,0,0,0.0,232.0,233.0
+product_id,int64,0,0,0,0,0.0,864.0,865.0
+dt,string,0,0,0,0,,,90.0
+sale_amount,double,0,0,0,0,0.0,44.9,
+hours_sale,list<element: double>,0,0,0,0,0.0,16.9,
+stock_hour6_22_cnt,int32,0,0,0,0,0.0,16.0,17.0
+hours_stock_status,list<element: int64>,0,0,0,0,0.0,1.0,
+discount,double,0,0,0,0,0.0,1.088,
+holiday_flag,int32,0,0,0,0,0.0,1.0,2.0
+activity_flag,int32,0,0,0,0,0.0,1.0,2.0
+precpt,double,0,0,0,0,0.0,42.5,
+avg_temperature,double,0,0,0,0,12.06,30.88,
+avg_humidity,double,0,0,0,0,27.35,100.0,
+avg_wind_level,double,0,0,0,0,0.97,3.85,

@@ -1,0 +1,17 @@
+conjunto,metrica,modelo,frente_a,diferencia,ic95Inf,ic95Sup,distinguible,nota
+validacion,MAE,ols,lgbm_l2,0.009532271656201963,0.007696702441238809,0.011331740992382856,True,
+validacion,RMSE,ols,lgbm_l2,-0.0017477355609123446,-0.013312734137123122,0.008958807298005439,False,
+validacion,MAE,ridge,lgbm_l2,0.0025444882006441794,0.0004759292993443368,0.004526644529569399,True,
+validacion,RMSE,ridge,lgbm_l2,-0.017238456711701766,-0.029438708524723765,-0.006174216460892844,True,
+validacion,MAE,rf,lgbm_l2,-0.004293309495519537,-0.005853105601406709,-0.002725627767838257,True,
+validacion,RMSE,rf,lgbm_l2,-0.017013373491273853,-0.023855072358829034,-0.010940143488707327,True,
+validacion,MAE,lgbm_l1,lgbm_l2,-0.005535840778491619,-0.0069468639289148055,-0.004314349449412422,True,
+validacion,RMSE,lgbm_l1,lgbm_l2,-0.010451773946512644,-0.01614054328252216,-0.0055006962182414,True,
+prueba,MAE,ols,lgbm_l2,0.00485558109196671,-7.842453434787795e-06,0.009033760644731962,False,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+prueba,RMSE,ols,lgbm_l2,-0.013716848233128354,-0.06099781613417303,0.021074108541953775,False,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+prueba,MAE,ridge,lgbm_l2,0.0025838785896973304,-0.0026765084171392144,0.007151142938790568,False,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+prueba,RMSE,ridge,lgbm_l2,-0.02874590738122873,-0.0809885659497598,0.010142127028248566,False,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+prueba,MAE,rf,lgbm_l2,-0.00022315747088674787,-0.002979931261027094,0.0025028894896550317,False,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+prueba,RMSE,rf,lgbm_l2,0.00752325336488513,-0.006515535235492115,0.024426752284870915,False,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+prueba,MAE,lgbm_l1,lgbm_l2,-0.004868525404508772,-0.007798421841337092,-0.0022153916602654406,True,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas
+prueba,RMSE,lgbm_l1,lgbm_l2,0.01445743201346028,-0.0026683010066509945,0.032231466863057556,False,prueba: métricas de comparación de modelos; no se usan para seleccionar nada; las selecciones de inventario siguen siendo las congeladas

@@ -1,0 +1,15 @@
+,train completo (2024-03-28 a 06-25),antes del primer corte (2024-03-28 a 05-28)
+series,4998.0,4998.0
+dias,90.0,62.0
+celdas,449820.0,309876.0
+seriesConRespaldoMad,11.0,14.0
+seriesSinEscala,0.0,0.0
+atipicosAltos,6121.0,3990.0
+pctAtipicosAltos,0.013607665288337557,0.012876118189211168
+seriesConAtipicoAlto,2105.0,1691.0
+pctSeriesConAtipicoAlto,0.4211684673869548,0.33833533413365346
+atipicosBajos,221.0,233.0
+pctAtipicosBajos,0.000491307634164777,0.0007519136686932838
+atipicosIqr,1668.0,1004.0
+pctAtipicosIqr,0.0037081499266373216,0.0032400056796912315
+iqrTambienZ,1649.0,955.0

@@ -1,0 +1,3080 @@
+{
+ "proyecto": "Selección de modelos de demanda y decisiones de reabastecimiento (FreshRetailNet-50K, piloto de 4,998 series)",
+ "fase": "5a: protocolo y selecciones congeladas solo con validación",
+ "fechaCongelamientoUTC": "2026-11-01T22:26:53Z",
+ "evalUsado": false,
+ "periodoValidacion": [
+  "2024-05-29",
+  "2024-06-25"
+ ],
+ "periodoEval": [
+  "2024-06-26",
+  "2024-07-02"
+ ],
+ "criterioOperativo": {
+  "descripcion": "Minimizar el excedente conservador (caducidad + inventario final vigente) / demanda sujeto a faltante / demanda <= 5 %. Objetivo experimental supuesto, no requisito observado del negocio.",
+  "limiteFaltante": 0.05,
+  "objetivoPrincipal": "tasaExcedente",
+  "objetivoSensibilidad": "tasaCaducidad",
+  "tasasAgregadas": "cocientes de sumas sobre todos los días de evaluación de todas las ventanas de cada m (ponderan por volumen normalizado)"
+ },
+ "vidasUtiles": [
+  1,
+  2,
+  3
+ ],
+ "simulacion": {
+  "ventanas": "rachas de días consecutivos con stock_hour6_22_cnt == 0",
+  "longitudMinima": "m + 2",
+  "calentamiento": "m - 1 días",
+  "inventarioInicial": 0,
+  "tiempoEntrega": 0,
+  "salida": "FIFO",
+  "demandaNoAtendida": "se pierde",
+  "caducidad": "al cierre del día m-ésimo desde la recepción",
+  "reglaPedido": "q_t = max(0, S_t - inventario utilizable), S_t = k * pronóstico",
+  "demanda": "ventas observadas en días sin faltante registrado",
+  "validacion": {
+   "m1": {
+    "ventanas": 10922,
+    "series": 4643,
+    "diasEvaluacion": 61722,
+    "demandaEvaluada": 64993.796,
+    "brechaBalanceMax": 2.2737367544323206e-13
+   },
+   "m2": {
+    "ventanas": 7602,
+    "series": 4204,
+    "diasEvaluacion": 44160,
+    "demandaEvaluada": 47135.526,
+    "brechaBalanceMax": 1.1368683772161603e-13
+   },
+   "m3": {
+    "ventanas": 5392,
+    "series": 3566,
+    "diasEvaluacion": 32138,
+    "demandaEvaluada": 34825.808000000005,
+    "brechaBalanceMax": 1.1368683772161603e-13
+   }
+  }
+ },
+ "rejillaK": [
+  0.8,
+  0.9,
+  0.92,
+  0.94,
+  0.96,
+  0.98,
+  1.0,
+  1.02,
+  1.04,
+  1.06,
+  1.08,
+  1.1,
+  1.12,
+  1.14,
+  1.16,
+  1.18,
+  1.2,
+  1.22,
+  1.24,
+  1.26,
+  1.28,
+  1.3,
+  1.32,
+  1.34,
+  1.36,
+  1.38,
+  1.4,
+  1.42,
+  1.44,
+  1.46,
+  1.48,
+  1.5
+ ],
+ "candidatos": [
+  {
+   "candidatoId": 0,
+   "etiqueta": "Referencia t−7 ×0.80",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.8,
+   "sencillez": 15
+  },
+  {
+   "candidatoId": 1,
+   "etiqueta": "Referencia t−7 ×0.90",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.9,
+   "sencillez": 9
+  },
+  {
+   "candidatoId": 2,
+   "etiqueta": "Referencia t−7 ×0.92",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.92,
+   "sencillez": 7
+  },
+  {
+   "candidatoId": 3,
+   "etiqueta": "Referencia t−7 ×0.94",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.94,
+   "sencillez": 5
+  },
+  {
+   "candidatoId": 4,
+   "etiqueta": "Referencia t−7 ×0.96",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.96,
+   "sencillez": 3
+  },
+  {
+   "candidatoId": 5,
+   "etiqueta": "Referencia t−7 ×0.98",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.98,
+   "sencillez": 1
+  },
+  {
+   "candidatoId": 6,
+   "etiqueta": "Referencia t−7 ×1.00",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.0,
+   "sencillez": 0
+  },
+  {
+   "candidatoId": 7,
+   "etiqueta": "Referencia t−7 ×1.02",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.02,
+   "sencillez": 2
+  },
+  {
+   "candidatoId": 8,
+   "etiqueta": "Referencia t−7 ×1.04",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.04,
+   "sencillez": 4
+  },
+  {
+   "candidatoId": 9,
+   "etiqueta": "Referencia t−7 ×1.06",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.06,
+   "sencillez": 6
+  },
+  {
+   "candidatoId": 10,
+   "etiqueta": "Referencia t−7 ×1.08",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.08,
+   "sencillez": 8
+  },
+  {
+   "candidatoId": 11,
+   "etiqueta": "Referencia t−7 ×1.10",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.1,
+   "sencillez": 10
+  },
+  {
+   "candidatoId": 12,
+   "etiqueta": "Referencia t−7 ×1.12",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.12,
+   "sencillez": 11
+  },
+  {
+   "candidatoId": 13,
+   "etiqueta": "Referencia t−7 ×1.14",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.14,
+   "sencillez": 12
+  },
+  {
+   "candidatoId": 14,
+   "etiqueta": "Referencia t−7 ×1.16",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.16,
+   "sencillez": 13
+  },
+  {
+   "candidatoId": 15,
+   "etiqueta": "Referencia t−7 ×1.18",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.18,
+   "sencillez": 14
+  },
+  {
+   "candidatoId": 16,
+   "etiqueta": "Referencia t−7 ×1.20",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.2,
+   "sencillez": 16
+  },
+  {
+   "candidatoId": 17,
+   "etiqueta": "Referencia t−7 ×1.22",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.22,
+   "sencillez": 17
+  },
+  {
+   "candidatoId": 18,
+   "etiqueta": "Referencia t−7 ×1.24",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.24,
+   "sencillez": 18
+  },
+  {
+   "candidatoId": 19,
+   "etiqueta": "Referencia t−7 ×1.26",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.26,
+   "sencillez": 19
+  },
+  {
+   "candidatoId": 20,
+   "etiqueta": "Referencia t−7 ×1.28",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.28,
+   "sencillez": 20
+  },
+  {
+   "candidatoId": 21,
+   "etiqueta": "Referencia t−7 ×1.30",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.3,
+   "sencillez": 21
+  },
+  {
+   "candidatoId": 22,
+   "etiqueta": "Referencia t−7 ×1.32",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.32,
+   "sencillez": 22
+  },
+  {
+   "candidatoId": 23,
+   "etiqueta": "Referencia t−7 ×1.34",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.34,
+   "sencillez": 23
+  },
+  {
+   "candidatoId": 24,
+   "etiqueta": "Referencia t−7 ×1.36",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.36,
+   "sencillez": 24
+  },
+  {
+   "candidatoId": 25,
+   "etiqueta": "Referencia t−7 ×1.38",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.38,
+   "sencillez": 25
+  },
+  {
+   "candidatoId": 26,
+   "etiqueta": "Referencia t−7 ×1.40",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.4,
+   "sencillez": 26
+  },
+  {
+   "candidatoId": 27,
+   "etiqueta": "Referencia t−7 ×1.42",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.42,
+   "sencillez": 27
+  },
+  {
+   "candidatoId": 28,
+   "etiqueta": "Referencia t−7 ×1.44",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.44,
+   "sencillez": 28
+  },
+  {
+   "candidatoId": 29,
+   "etiqueta": "Referencia t−7 ×1.46",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.46,
+   "sencillez": 29
+  },
+  {
+   "candidatoId": 30,
+   "etiqueta": "Referencia t−7 ×1.48",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.48,
+   "sencillez": 30
+  },
+  {
+   "candidatoId": 31,
+   "etiqueta": "Referencia t−7 ×1.50",
+   "modelo": "estacional_t-7",
+   "variante": "no_aplica",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.5,
+   "sencillez": 31
+  },
+  {
+   "candidatoId": 32,
+   "etiqueta": "Ridge (sin act.) ×0.80",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.8,
+   "sencillez": 47
+  },
+  {
+   "candidatoId": 33,
+   "etiqueta": "Ridge (sin act.) ×0.90",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.9,
+   "sencillez": 41
+  },
+  {
+   "candidatoId": 34,
+   "etiqueta": "Ridge (sin act.) ×0.92",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.92,
+   "sencillez": 39
+  },
+  {
+   "candidatoId": 35,
+   "etiqueta": "Ridge (sin act.) ×0.94",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.94,
+   "sencillez": 37
+  },
+  {
+   "candidatoId": 36,
+   "etiqueta": "Ridge (sin act.) ×0.96",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.96,
+   "sencillez": 35
+  },
+  {
+   "candidatoId": 37,
+   "etiqueta": "Ridge (sin act.) ×0.98",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.98,
+   "sencillez": 33
+  },
+  {
+   "candidatoId": 38,
+   "etiqueta": "Ridge (sin act.) ×1.00",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.0,
+   "sencillez": 32
+  },
+  {
+   "candidatoId": 39,
+   "etiqueta": "Ridge (sin act.) ×1.02",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.02,
+   "sencillez": 34
+  },
+  {
+   "candidatoId": 40,
+   "etiqueta": "Ridge (sin act.) ×1.04",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.04,
+   "sencillez": 36
+  },
+  {
+   "candidatoId": 41,
+   "etiqueta": "Ridge (sin act.) ×1.06",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.06,
+   "sencillez": 38
+  },
+  {
+   "candidatoId": 42,
+   "etiqueta": "Ridge (sin act.) ×1.08",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.08,
+   "sencillez": 40
+  },
+  {
+   "candidatoId": 43,
+   "etiqueta": "Ridge (sin act.) ×1.10",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.1,
+   "sencillez": 42
+  },
+  {
+   "candidatoId": 44,
+   "etiqueta": "Ridge (sin act.) ×1.12",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.12,
+   "sencillez": 43
+  },
+  {
+   "candidatoId": 45,
+   "etiqueta": "Ridge (sin act.) ×1.14",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.14,
+   "sencillez": 44
+  },
+  {
+   "candidatoId": 46,
+   "etiqueta": "Ridge (sin act.) ×1.16",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.16,
+   "sencillez": 45
+  },
+  {
+   "candidatoId": 47,
+   "etiqueta": "Ridge (sin act.) ×1.18",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.18,
+   "sencillez": 46
+  },
+  {
+   "candidatoId": 48,
+   "etiqueta": "Ridge (sin act.) ×1.20",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.2,
+   "sencillez": 48
+  },
+  {
+   "candidatoId": 49,
+   "etiqueta": "Ridge (sin act.) ×1.22",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.22,
+   "sencillez": 49
+  },
+  {
+   "candidatoId": 50,
+   "etiqueta": "Ridge (sin act.) ×1.24",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.24,
+   "sencillez": 50
+  },
+  {
+   "candidatoId": 51,
+   "etiqueta": "Ridge (sin act.) ×1.26",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.26,
+   "sencillez": 51
+  },
+  {
+   "candidatoId": 52,
+   "etiqueta": "Ridge (sin act.) ×1.28",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.28,
+   "sencillez": 52
+  },
+  {
+   "candidatoId": 53,
+   "etiqueta": "Ridge (sin act.) ×1.30",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.3,
+   "sencillez": 53
+  },
+  {
+   "candidatoId": 54,
+   "etiqueta": "Ridge (sin act.) ×1.32",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.32,
+   "sencillez": 54
+  },
+  {
+   "candidatoId": 55,
+   "etiqueta": "Ridge (sin act.) ×1.34",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.34,
+   "sencillez": 55
+  },
+  {
+   "candidatoId": 56,
+   "etiqueta": "Ridge (sin act.) ×1.36",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.36,
+   "sencillez": 56
+  },
+  {
+   "candidatoId": 57,
+   "etiqueta": "Ridge (sin act.) ×1.38",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.38,
+   "sencillez": 57
+  },
+  {
+   "candidatoId": 58,
+   "etiqueta": "Ridge (sin act.) ×1.40",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.4,
+   "sencillez": 58
+  },
+  {
+   "candidatoId": 59,
+   "etiqueta": "Ridge (sin act.) ×1.42",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.42,
+   "sencillez": 59
+  },
+  {
+   "candidatoId": 60,
+   "etiqueta": "Ridge (sin act.) ×1.44",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.44,
+   "sencillez": 60
+  },
+  {
+   "candidatoId": 61,
+   "etiqueta": "Ridge (sin act.) ×1.46",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.46,
+   "sencillez": 61
+  },
+  {
+   "candidatoId": 62,
+   "etiqueta": "Ridge (sin act.) ×1.48",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.48,
+   "sencillez": 62
+  },
+  {
+   "candidatoId": 63,
+   "etiqueta": "Ridge (sin act.) ×1.50",
+   "modelo": "ridge",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.5,
+   "sencillez": 63
+  },
+  {
+   "candidatoId": 64,
+   "etiqueta": "Ridge (con act.) ×0.80",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.8,
+   "sencillez": 146
+  },
+  {
+   "candidatoId": 65,
+   "etiqueta": "Ridge (con act.) ×0.90",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.9,
+   "sencillez": 140
+  },
+  {
+   "candidatoId": 66,
+   "etiqueta": "Ridge (con act.) ×0.92",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.92,
+   "sencillez": 138
+  },
+  {
+   "candidatoId": 67,
+   "etiqueta": "Ridge (con act.) ×0.94",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.94,
+   "sencillez": 136
+  },
+  {
+   "candidatoId": 68,
+   "etiqueta": "Ridge (con act.) ×0.96",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.96,
+   "sencillez": 134
+  },
+  {
+   "candidatoId": 69,
+   "etiqueta": "Ridge (con act.) ×0.98",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.98,
+   "sencillez": 132
+  },
+  {
+   "candidatoId": 70,
+   "etiqueta": "Ridge (con act.) ×1.00",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.0,
+   "sencillez": 131
+  },
+  {
+   "candidatoId": 71,
+   "etiqueta": "Ridge (con act.) ×1.02",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.02,
+   "sencillez": 133
+  },
+  {
+   "candidatoId": 72,
+   "etiqueta": "Ridge (con act.) ×1.04",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.04,
+   "sencillez": 135
+  },
+  {
+   "candidatoId": 73,
+   "etiqueta": "Ridge (con act.) ×1.06",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.06,
+   "sencillez": 137
+  },
+  {
+   "candidatoId": 74,
+   "etiqueta": "Ridge (con act.) ×1.08",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.08,
+   "sencillez": 139
+  },
+  {
+   "candidatoId": 75,
+   "etiqueta": "Ridge (con act.) ×1.10",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.1,
+   "sencillez": 141
+  },
+  {
+   "candidatoId": 76,
+   "etiqueta": "Ridge (con act.) ×1.12",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.12,
+   "sencillez": 142
+  },
+  {
+   "candidatoId": 77,
+   "etiqueta": "Ridge (con act.) ×1.14",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.14,
+   "sencillez": 143
+  },
+  {
+   "candidatoId": 78,
+   "etiqueta": "Ridge (con act.) ×1.16",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.16,
+   "sencillez": 144
+  },
+  {
+   "candidatoId": 79,
+   "etiqueta": "Ridge (con act.) ×1.18",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.18,
+   "sencillez": 145
+  },
+  {
+   "candidatoId": 80,
+   "etiqueta": "Ridge (con act.) ×1.20",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.2,
+   "sencillez": 147
+  },
+  {
+   "candidatoId": 81,
+   "etiqueta": "Ridge (con act.) ×1.22",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.22,
+   "sencillez": 148
+  },
+  {
+   "candidatoId": 82,
+   "etiqueta": "Ridge (con act.) ×1.24",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.24,
+   "sencillez": 149
+  },
+  {
+   "candidatoId": 83,
+   "etiqueta": "Ridge (con act.) ×1.26",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.26,
+   "sencillez": 150
+  },
+  {
+   "candidatoId": 84,
+   "etiqueta": "Ridge (con act.) ×1.28",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.28,
+   "sencillez": 151
+  },
+  {
+   "candidatoId": 85,
+   "etiqueta": "Ridge (con act.) ×1.30",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.3,
+   "sencillez": 152
+  },
+  {
+   "candidatoId": 86,
+   "etiqueta": "Ridge (con act.) ×1.32",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.32,
+   "sencillez": 153
+  },
+  {
+   "candidatoId": 87,
+   "etiqueta": "Ridge (con act.) ×1.34",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.34,
+   "sencillez": 154
+  },
+  {
+   "candidatoId": 88,
+   "etiqueta": "Ridge (con act.) ×1.36",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.36,
+   "sencillez": 155
+  },
+  {
+   "candidatoId": 89,
+   "etiqueta": "Ridge (con act.) ×1.38",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.38,
+   "sencillez": 156
+  },
+  {
+   "candidatoId": 90,
+   "etiqueta": "Ridge (con act.) ×1.40",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.4,
+   "sencillez": 157
+  },
+  {
+   "candidatoId": 91,
+   "etiqueta": "Ridge (con act.) ×1.42",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.42,
+   "sencillez": 158
+  },
+  {
+   "candidatoId": 92,
+   "etiqueta": "Ridge (con act.) ×1.44",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.44,
+   "sencillez": 159
+  },
+  {
+   "candidatoId": 93,
+   "etiqueta": "Ridge (con act.) ×1.46",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.46,
+   "sencillez": 160
+  },
+  {
+   "candidatoId": 94,
+   "etiqueta": "Ridge (con act.) ×1.48",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.48,
+   "sencillez": 161
+  },
+  {
+   "candidatoId": 95,
+   "etiqueta": "Ridge (con act.) ×1.50",
+   "modelo": "ridge",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.5,
+   "sencillez": 162
+  },
+  {
+   "candidatoId": 96,
+   "etiqueta": "LGBM-L2 (sin act.) ×0.80",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.8,
+   "sencillez": 79
+  },
+  {
+   "candidatoId": 97,
+   "etiqueta": "LGBM-L2 (sin act.) ×0.90",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.9,
+   "sencillez": 73
+  },
+  {
+   "candidatoId": 98,
+   "etiqueta": "LGBM-L2 (sin act.) ×0.92",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.92,
+   "sencillez": 71
+  },
+  {
+   "candidatoId": 99,
+   "etiqueta": "LGBM-L2 (sin act.) ×0.94",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.94,
+   "sencillez": 69
+  },
+  {
+   "candidatoId": 100,
+   "etiqueta": "LGBM-L2 (sin act.) ×0.96",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.96,
+   "sencillez": 67
+  },
+  {
+   "candidatoId": 101,
+   "etiqueta": "LGBM-L2 (sin act.) ×0.98",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.98,
+   "sencillez": 65
+  },
+  {
+   "candidatoId": 102,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.00",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.0,
+   "sencillez": 64
+  },
+  {
+   "candidatoId": 103,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.02",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.02,
+   "sencillez": 66
+  },
+  {
+   "candidatoId": 104,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.04",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.04,
+   "sencillez": 68
+  },
+  {
+   "candidatoId": 105,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.06",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.06,
+   "sencillez": 70
+  },
+  {
+   "candidatoId": 106,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.08",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.08,
+   "sencillez": 72
+  },
+  {
+   "candidatoId": 107,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.10",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.1,
+   "sencillez": 74
+  },
+  {
+   "candidatoId": 108,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.12",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.12,
+   "sencillez": 75
+  },
+  {
+   "candidatoId": 109,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.14",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.14,
+   "sencillez": 76
+  },
+  {
+   "candidatoId": 110,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.16",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.16,
+   "sencillez": 77
+  },
+  {
+   "candidatoId": 111,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.18",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.18,
+   "sencillez": 78
+  },
+  {
+   "candidatoId": 112,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.20",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.2,
+   "sencillez": 80
+  },
+  {
+   "candidatoId": 113,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.22",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.22,
+   "sencillez": 81
+  },
+  {
+   "candidatoId": 114,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.24",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.24,
+   "sencillez": 82
+  },
+  {
+   "candidatoId": 115,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.26",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.26,
+   "sencillez": 83
+  },
+  {
+   "candidatoId": 116,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.28",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.28,
+   "sencillez": 84
+  },
+  {
+   "candidatoId": 117,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.30",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.3,
+   "sencillez": 85
+  },
+  {
+   "candidatoId": 118,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.32",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.32,
+   "sencillez": 86
+  },
+  {
+   "candidatoId": 119,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.34",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.34,
+   "sencillez": 87
+  },
+  {
+   "candidatoId": 120,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.36",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.36,
+   "sencillez": 88
+  },
+  {
+   "candidatoId": 121,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.38",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.38,
+   "sencillez": 89
+  },
+  {
+   "candidatoId": 122,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.40",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.4,
+   "sencillez": 90
+  },
+  {
+   "candidatoId": 123,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.42",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.42,
+   "sencillez": 91
+  },
+  {
+   "candidatoId": 124,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.44",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.44,
+   "sencillez": 92
+  },
+  {
+   "candidatoId": 125,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.46",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.46,
+   "sencillez": 93
+  },
+  {
+   "candidatoId": 126,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.48",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.48,
+   "sencillez": 94
+  },
+  {
+   "candidatoId": 127,
+   "etiqueta": "LGBM-L2 (sin act.) ×1.50",
+   "modelo": "lgbm_l2",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.5,
+   "sencillez": 95
+  },
+  {
+   "candidatoId": 128,
+   "etiqueta": "LGBM-L2 (con act.) ×0.80",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.8,
+   "sencillez": 178
+  },
+  {
+   "candidatoId": 129,
+   "etiqueta": "LGBM-L2 (con act.) ×0.90",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.9,
+   "sencillez": 172
+  },
+  {
+   "candidatoId": 130,
+   "etiqueta": "LGBM-L2 (con act.) ×0.92",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.92,
+   "sencillez": 170
+  },
+  {
+   "candidatoId": 131,
+   "etiqueta": "LGBM-L2 (con act.) ×0.94",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.94,
+   "sencillez": 168
+  },
+  {
+   "candidatoId": 132,
+   "etiqueta": "LGBM-L2 (con act.) ×0.96",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.96,
+   "sencillez": 166
+  },
+  {
+   "candidatoId": 133,
+   "etiqueta": "LGBM-L2 (con act.) ×0.98",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.98,
+   "sencillez": 164
+  },
+  {
+   "candidatoId": 134,
+   "etiqueta": "LGBM-L2 (con act.) ×1.00",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.0,
+   "sencillez": 163
+  },
+  {
+   "candidatoId": 135,
+   "etiqueta": "LGBM-L2 (con act.) ×1.02",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.02,
+   "sencillez": 165
+  },
+  {
+   "candidatoId": 136,
+   "etiqueta": "LGBM-L2 (con act.) ×1.04",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.04,
+   "sencillez": 167
+  },
+  {
+   "candidatoId": 137,
+   "etiqueta": "LGBM-L2 (con act.) ×1.06",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.06,
+   "sencillez": 169
+  },
+  {
+   "candidatoId": 138,
+   "etiqueta": "LGBM-L2 (con act.) ×1.08",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.08,
+   "sencillez": 171
+  },
+  {
+   "candidatoId": 139,
+   "etiqueta": "LGBM-L2 (con act.) ×1.10",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.1,
+   "sencillez": 173
+  },
+  {
+   "candidatoId": 140,
+   "etiqueta": "LGBM-L2 (con act.) ×1.12",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.12,
+   "sencillez": 174
+  },
+  {
+   "candidatoId": 141,
+   "etiqueta": "LGBM-L2 (con act.) ×1.14",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.14,
+   "sencillez": 175
+  },
+  {
+   "candidatoId": 142,
+   "etiqueta": "LGBM-L2 (con act.) ×1.16",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.16,
+   "sencillez": 176
+  },
+  {
+   "candidatoId": 143,
+   "etiqueta": "LGBM-L2 (con act.) ×1.18",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.18,
+   "sencillez": 177
+  },
+  {
+   "candidatoId": 144,
+   "etiqueta": "LGBM-L2 (con act.) ×1.20",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.2,
+   "sencillez": 179
+  },
+  {
+   "candidatoId": 145,
+   "etiqueta": "LGBM-L2 (con act.) ×1.22",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.22,
+   "sencillez": 180
+  },
+  {
+   "candidatoId": 146,
+   "etiqueta": "LGBM-L2 (con act.) ×1.24",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.24,
+   "sencillez": 181
+  },
+  {
+   "candidatoId": 147,
+   "etiqueta": "LGBM-L2 (con act.) ×1.26",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.26,
+   "sencillez": 182
+  },
+  {
+   "candidatoId": 148,
+   "etiqueta": "LGBM-L2 (con act.) ×1.28",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.28,
+   "sencillez": 183
+  },
+  {
+   "candidatoId": 149,
+   "etiqueta": "LGBM-L2 (con act.) ×1.30",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.3,
+   "sencillez": 184
+  },
+  {
+   "candidatoId": 150,
+   "etiqueta": "LGBM-L2 (con act.) ×1.32",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.32,
+   "sencillez": 185
+  },
+  {
+   "candidatoId": 151,
+   "etiqueta": "LGBM-L2 (con act.) ×1.34",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.34,
+   "sencillez": 186
+  },
+  {
+   "candidatoId": 152,
+   "etiqueta": "LGBM-L2 (con act.) ×1.36",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.36,
+   "sencillez": 187
+  },
+  {
+   "candidatoId": 153,
+   "etiqueta": "LGBM-L2 (con act.) ×1.38",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.38,
+   "sencillez": 188
+  },
+  {
+   "candidatoId": 154,
+   "etiqueta": "LGBM-L2 (con act.) ×1.40",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.4,
+   "sencillez": 189
+  },
+  {
+   "candidatoId": 155,
+   "etiqueta": "LGBM-L2 (con act.) ×1.42",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.42,
+   "sencillez": 190
+  },
+  {
+   "candidatoId": 156,
+   "etiqueta": "LGBM-L2 (con act.) ×1.44",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.44,
+   "sencillez": 191
+  },
+  {
+   "candidatoId": 157,
+   "etiqueta": "LGBM-L2 (con act.) ×1.46",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.46,
+   "sencillez": 192
+  },
+  {
+   "candidatoId": 158,
+   "etiqueta": "LGBM-L2 (con act.) ×1.48",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.48,
+   "sencillez": 193
+  },
+  {
+   "candidatoId": 159,
+   "etiqueta": "LGBM-L2 (con act.) ×1.50",
+   "modelo": "lgbm_l2",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.5,
+   "sencillez": 194
+  },
+  {
+   "candidatoId": 160,
+   "etiqueta": "LGBM-L1 (sin act.) ×0.80",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.8,
+   "sencillez": 111
+  },
+  {
+   "candidatoId": 161,
+   "etiqueta": "LGBM-L1 (sin act.) ×0.90",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.9,
+   "sencillez": 105
+  },
+  {
+   "candidatoId": 162,
+   "etiqueta": "LGBM-L1 (sin act.) ×0.92",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.92,
+   "sencillez": 103
+  },
+  {
+   "candidatoId": 163,
+   "etiqueta": "LGBM-L1 (sin act.) ×0.94",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.94,
+   "sencillez": 101
+  },
+  {
+   "candidatoId": 164,
+   "etiqueta": "LGBM-L1 (sin act.) ×0.96",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.96,
+   "sencillez": 99
+  },
+  {
+   "candidatoId": 165,
+   "etiqueta": "LGBM-L1 (sin act.) ×0.98",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.98,
+   "sencillez": 97
+  },
+  {
+   "candidatoId": 166,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.00",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.0,
+   "sencillez": 96
+  },
+  {
+   "candidatoId": 167,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.02",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.02,
+   "sencillez": 98
+  },
+  {
+   "candidatoId": 168,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.04",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.04,
+   "sencillez": 100
+  },
+  {
+   "candidatoId": 169,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.06",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.06,
+   "sencillez": 102
+  },
+  {
+   "candidatoId": 170,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.08",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.08,
+   "sencillez": 104
+  },
+  {
+   "candidatoId": 171,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.10",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.1,
+   "sencillez": 106
+  },
+  {
+   "candidatoId": 172,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.12",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.12,
+   "sencillez": 107
+  },
+  {
+   "candidatoId": 173,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.14",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.14,
+   "sencillez": 108
+  },
+  {
+   "candidatoId": 174,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.16",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.16,
+   "sencillez": 109
+  },
+  {
+   "candidatoId": 175,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.18",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.18,
+   "sencillez": 110
+  },
+  {
+   "candidatoId": 176,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.20",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.2,
+   "sencillez": 112
+  },
+  {
+   "candidatoId": 177,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.22",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.22,
+   "sencillez": 113
+  },
+  {
+   "candidatoId": 178,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.24",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.24,
+   "sencillez": 114
+  },
+  {
+   "candidatoId": 179,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.26",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.26,
+   "sencillez": 115
+  },
+  {
+   "candidatoId": 180,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.28",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.28,
+   "sencillez": 116
+  },
+  {
+   "candidatoId": 181,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.30",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.3,
+   "sencillez": 117
+  },
+  {
+   "candidatoId": 182,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.32",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.32,
+   "sencillez": 118
+  },
+  {
+   "candidatoId": 183,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.34",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.34,
+   "sencillez": 119
+  },
+  {
+   "candidatoId": 184,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.36",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.36,
+   "sencillez": 120
+  },
+  {
+   "candidatoId": 185,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.38",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.38,
+   "sencillez": 121
+  },
+  {
+   "candidatoId": 186,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.40",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.4,
+   "sencillez": 122
+  },
+  {
+   "candidatoId": 187,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.42",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.42,
+   "sencillez": 123
+  },
+  {
+   "candidatoId": 188,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.44",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.44,
+   "sencillez": 124
+  },
+  {
+   "candidatoId": 189,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.46",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.46,
+   "sencillez": 125
+  },
+  {
+   "candidatoId": 190,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.48",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.48,
+   "sencillez": 126
+  },
+  {
+   "candidatoId": 191,
+   "etiqueta": "LGBM-L1 (sin act.) ×1.50",
+   "modelo": "lgbm_l1",
+   "variante": "sin_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.5,
+   "sencillez": 127
+  },
+  {
+   "candidatoId": 192,
+   "etiqueta": "LGBM-L1 (con act.) ×0.80",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.8,
+   "sencillez": 210
+  },
+  {
+   "candidatoId": 193,
+   "etiqueta": "LGBM-L1 (con act.) ×0.90",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.9,
+   "sencillez": 204
+  },
+  {
+   "candidatoId": 194,
+   "etiqueta": "LGBM-L1 (con act.) ×0.92",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.92,
+   "sencillez": 202
+  },
+  {
+   "candidatoId": 195,
+   "etiqueta": "LGBM-L1 (con act.) ×0.94",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.94,
+   "sencillez": 200
+  },
+  {
+   "candidatoId": 196,
+   "etiqueta": "LGBM-L1 (con act.) ×0.96",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.96,
+   "sencillez": 198
+  },
+  {
+   "candidatoId": 197,
+   "etiqueta": "LGBM-L1 (con act.) ×0.98",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 0.98,
+   "sencillez": 196
+  },
+  {
+   "candidatoId": 198,
+   "etiqueta": "LGBM-L1 (con act.) ×1.00",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.0,
+   "sencillez": 195
+  },
+  {
+   "candidatoId": 199,
+   "etiqueta": "LGBM-L1 (con act.) ×1.02",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.02,
+   "sencillez": 197
+  },
+  {
+   "candidatoId": 200,
+   "etiqueta": "LGBM-L1 (con act.) ×1.04",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.04,
+   "sencillez": 199
+  },
+  {
+   "candidatoId": 201,
+   "etiqueta": "LGBM-L1 (con act.) ×1.06",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.06,
+   "sencillez": 201
+  },
+  {
+   "candidatoId": 202,
+   "etiqueta": "LGBM-L1 (con act.) ×1.08",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.08,
+   "sencillez": 203
+  },
+  {
+   "candidatoId": 203,
+   "etiqueta": "LGBM-L1 (con act.) ×1.10",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.1,
+   "sencillez": 205
+  },
+  {
+   "candidatoId": 204,
+   "etiqueta": "LGBM-L1 (con act.) ×1.12",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.12,
+   "sencillez": 206
+  },
+  {
+   "candidatoId": 205,
+   "etiqueta": "LGBM-L1 (con act.) ×1.14",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.14,
+   "sencillez": 207
+  },
+  {
+   "candidatoId": 206,
+   "etiqueta": "LGBM-L1 (con act.) ×1.16",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.16,
+   "sencillez": 208
+  },
+  {
+   "candidatoId": 207,
+   "etiqueta": "LGBM-L1 (con act.) ×1.18",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.18,
+   "sencillez": 209
+  },
+  {
+   "candidatoId": 208,
+   "etiqueta": "LGBM-L1 (con act.) ×1.20",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.2,
+   "sencillez": 211
+  },
+  {
+   "candidatoId": 209,
+   "etiqueta": "LGBM-L1 (con act.) ×1.22",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.22,
+   "sencillez": 212
+  },
+  {
+   "candidatoId": 210,
+   "etiqueta": "LGBM-L1 (con act.) ×1.24",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.24,
+   "sencillez": 213
+  },
+  {
+   "candidatoId": 211,
+   "etiqueta": "LGBM-L1 (con act.) ×1.26",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.26,
+   "sencillez": 214
+  },
+  {
+   "candidatoId": 212,
+   "etiqueta": "LGBM-L1 (con act.) ×1.28",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.28,
+   "sencillez": 215
+  },
+  {
+   "candidatoId": 213,
+   "etiqueta": "LGBM-L1 (con act.) ×1.30",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.3,
+   "sencillez": 216
+  },
+  {
+   "candidatoId": 214,
+   "etiqueta": "LGBM-L1 (con act.) ×1.32",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.32,
+   "sencillez": 217
+  },
+  {
+   "candidatoId": 215,
+   "etiqueta": "LGBM-L1 (con act.) ×1.34",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.34,
+   "sencillez": 218
+  },
+  {
+   "candidatoId": 216,
+   "etiqueta": "LGBM-L1 (con act.) ×1.36",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.36,
+   "sencillez": 219
+  },
+  {
+   "candidatoId": 217,
+   "etiqueta": "LGBM-L1 (con act.) ×1.38",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.38,
+   "sencillez": 220
+  },
+  {
+   "candidatoId": 218,
+   "etiqueta": "LGBM-L1 (con act.) ×1.40",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.4,
+   "sencillez": 221
+  },
+  {
+   "candidatoId": 219,
+   "etiqueta": "LGBM-L1 (con act.) ×1.42",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.42,
+   "sencillez": 222
+  },
+  {
+   "candidatoId": 220,
+   "etiqueta": "LGBM-L1 (con act.) ×1.44",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.44,
+   "sencillez": 223
+  },
+  {
+   "candidatoId": 221,
+   "etiqueta": "LGBM-L1 (con act.) ×1.46",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.46,
+   "sencillez": 224
+  },
+  {
+   "candidatoId": 222,
+   "etiqueta": "LGBM-L1 (con act.) ×1.48",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.48,
+   "sencillez": 225
+  },
+  {
+   "candidatoId": 223,
+   "etiqueta": "LGBM-L1 (con act.) ×1.50",
+   "modelo": "lgbm_l1",
+   "variante": "con_actividad",
+   "tipo": "puntual",
+   "cuantil": null,
+   "k": 1.5,
+   "sencillez": 226
+  },
+  {
+   "candidatoId": 224,
+   "etiqueta": "LGBM-q0.75 (sin act.)",
+   "modelo": "lgbm_q0.75",
+   "variante": "sin_actividad",
+   "tipo": "cuantil",
+   "cuantil": 0.75,
+   "k": 1.0,
+   "sencillez": 128
+  },
+  {
+   "candidatoId": 225,
+   "etiqueta": "LGBM-q0.75 (con act.)",
+   "modelo": "lgbm_q0.75",
+   "variante": "con_actividad",
+   "tipo": "cuantil",
+   "cuantil": 0.75,
+   "k": 1.0,
+   "sencillez": 227
+  },
+  {
+   "candidatoId": 226,
+   "etiqueta": "LGBM-q0.90 (sin act.)",
+   "modelo": "lgbm_q0.90",
+   "variante": "sin_actividad",
+   "tipo": "cuantil",
+   "cuantil": 0.9,
+   "k": 1.0,
+   "sencillez": 129
+  },
+  {
+   "candidatoId": 227,
+   "etiqueta": "LGBM-q0.90 (con act.)",
+   "modelo": "lgbm_q0.90",
+   "variante": "con_actividad",
+   "tipo": "cuantil",
+   "cuantil": 0.9,
+   "k": 1.0,
+   "sencillez": 228
+  },
+  {
+   "candidatoId": 228,
+   "etiqueta": "LGBM-q0.95 (sin act.)",
+   "modelo": "lgbm_q0.95",
+   "variante": "sin_actividad",
+   "tipo": "cuantil",
+   "cuantil": 0.95,
+   "k": 1.0,
+   "sencillez": 130
+  },
+  {
+   "candidatoId": 229,
+   "etiqueta": "LGBM-q0.95 (con act.)",
+   "modelo": "lgbm_q0.95",
+   "variante": "con_actividad",
+   "tipo": "cuantil",
+   "cuantil": 0.95,
+   "k": 1.0,
+   "sencillez": 229
+  }
+ ],
+ "criterios": {
+  "C1": "Entre los 7 pronósticos puntuales (referencia, Ridge, L2, L1; con/sin actividad), el de menor WAPE agregado en el análisis principal de validación (82,084 celdas, 4 cortes). Para ese modelo se elige k en la rejilla con la regla operativa, por m. C1_ingenuo (descriptivo): el mismo modelo con k = 1.",
+  "C2": "Para cada nivel tau en {0.75, 0.90, 0.95}, la variante (sin/con actividad) con menor pinball en tau en el análisis principal (no se comparan pinball de niveles distintos). Entre los tres ganadores se elige el nivel con la regla operativa, por m (k = 1).",
+  "C3": "Entre las 230 candidatas, la de menor objetivo sujeto a faltante <= 5 % en la simulación de validación, por m."
+ },
+ "pasoPronostico": {
+  "WAPE": {
+   "Referencia t−7": 0.41394097664556545,
+   "Ridge (sin act.)": 0.3136526455781753,
+   "Ridge (con act.)": 0.3121630494508134,
+   "LGBM-L2 (sin act.)": 0.31386095674080056,
+   "LGBM-L2 (con act.)": 0.30979062500207327,
+   "LGBM-L1 (sin act.)": 0.30809004124371164,
+   "LGBM-L1 (con act.)": 0.30462923600326114
+  },
+  "ganadorWAPE": "LGBM-L1 (con act.)",
+  "pinball": {
+   "LGBM-q0.75 (sin act.)": 0.1408074293661271,
+   "LGBM-q0.75 (con act.)": 0.13879974533214853,
+   "LGBM-q0.90 (sin act.)": 0.08622778221180653,
+   "LGBM-q0.90 (con act.)": 0.08419622722216616,
+   "LGBM-q0.95 (sin act.)": 0.05460528879142798,
+   "LGBM-q0.95 (con act.)": 0.0531466477782642
+  },
+  "ganadoresPinball": [
+   "LGBM-q0.75 (con act.)",
+   "LGBM-q0.90 (con act.)",
+   "LGBM-q0.95 (con act.)"
+  ]
+ },
+ "desempates": [
+  "menor tasa de faltante",
+  "menor tasa de caducidad",
+  "opción más sencilla: sin actividad antes que con actividad; referencia < Ridge < L2 < L1 < cuantílicos; cuantil menor; k más cercano a 1; k menor",
+  "dos tasas iguales hasta 12 decimales se consideran empatadas"
+ ],
+ "reglaSinFactible": "Si ninguna candidata del criterio cumple faltante <= 5 %, se elige la de menor faltante (desempates: menor caducidad, más sencilla) y se marca como 'no cumple'.",
+ "selecciones": {
+  "m1": {
+   "excedente": {
+    "C1": {
+     "candidatoId": 218,
+     "configuracion": "LGBM-L1 (con act.) ×1.40",
+     "modelo": "lgbm_l1",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.4,
+     "validacion": {
+      "tasaFaltante": 0.04950652448731168,
+      "tasaCaducidad": 0.4218733327883266,
+      "tasaInventarioFinal": 0.0,
+      "tasaExcedente": 0.4218733327883266
+     },
+     "estado": "cumple"
+    },
+    "C1_ingenuo": {
+     "candidatoId": 198,
+     "configuracion": "LGBM-L1 (con act.) ×1.00",
+     "modelo": "lgbm_l1",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.0,
+     "validacion": {
+      "tasaFaltante": 0.16426547041208703,
+      "tasaCaducidad": 0.14452747634138446,
+      "tasaInventarioFinal": 0.0,
+      "tasaExcedente": 0.14452747634138446
+     },
+     "estado": "no cumple"
+    },
+    "C2": {
+     "candidatoId": 227,
+     "configuracion": "LGBM-q0.90 (con act.)",
+     "modelo": "lgbm_q0.90",
+     "variante": "con_actividad",
+     "tipo": "cuantil",
+     "cuantil": 0.9,
+     "k": 1.0,
+     "validacion": {
+      "tasaFaltante": 0.029877898264546336,
+      "tasaCaducidad": 0.5154650774242943,
+      "tasaInventarioFinal": 0.0,
+      "tasaExcedente": 0.5154650774242943
+     },
+     "estado": "cumple"
+    },
+    "C3": {
+     "candidatoId": 151,
+     "configuracion": "LGBM-L2 (con act.) ×1.34",
+     "modelo": "lgbm_l2",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.34,
+     "validacion": {
+      "tasaFaltante": 0.0497376807934342,
+      "tasaCaducidad": 0.4007094416947271,
+      "tasaInventarioFinal": 0.0,
+      "tasaExcedente": 0.4007094416947271
+     },
+     "estado": "cumple"
+    }
+   },
+   "caducidad": {
+    "C1": {
+     "candidatoId": 218,
+     "configuracion": "LGBM-L1 (con act.) ×1.40",
+     "modelo": "lgbm_l1",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.4,
+     "validacion": {
+      "tasaFaltante": 0.04950652448731168,
+      "tasaCaducidad": 0.4218733327883266,
+      "tasaInventarioFinal": 0.0,
+      "tasaExcedente": 0.4218733327883266
+     },
+     "estado": "cumple"
+    },
+    "C1_ingenuo": {
+     "candidatoId": 198,
+     "configuracion": "LGBM-L1 (con act.) ×1.00",
+     "modelo": "lgbm_l1",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.0,
+     "validacion": {
+      "tasaFaltante": 0.16426547041208703,
+      "tasaCaducidad": 0.14452747634138446,
+      "tasaInventarioFinal": 0.0,
+      "tasaExcedente": 0.14452747634138446
+     },
+     "estado": "no cumple"
+    },
+    "C2": {
+     "candidatoId": 227,
+     "configuracion": "LGBM-q0.90 (con act.)",
+     "modelo": "lgbm_q0.90",
+     "variante": "con_actividad",
+     "tipo": "cuantil",
+     "cuantil": 0.9,
+     "k": 1.0,
+     "validacion": {
+      "tasaFaltante": 0.029877898264546336,
+      "tasaCaducidad": 0.5154650774242943,
+      "tasaInventarioFinal": 0.0,
+      "tasaExcedente": 0.5154650774242943
+     },
+     "estado": "cumple"
+    },
+    "C3": {
+     "candidatoId": 151,
+     "configuracion": "LGBM-L2 (con act.) ×1.34",
+     "modelo": "lgbm_l2",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.34,
+     "validacion": {
+      "tasaFaltante": 0.0497376807934342,
+      "tasaCaducidad": 0.4007094416947271,
+      "tasaInventarioFinal": 0.0,
+      "tasaExcedente": 0.4007094416947271
+     },
+     "estado": "cumple"
+    }
+   }
+  },
+  "m2": {
+   "excedente": {
+    "C1": {
+     "candidatoId": 218,
+     "configuracion": "LGBM-L1 (con act.) ×1.40",
+     "modelo": "lgbm_l1",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.4,
+     "validacion": {
+      "tasaFaltante": 0.04934605219163831,
+      "tasaCaducidad": 0.03827297323808737,
+      "tasaInventarioFinal": 0.059826712320336914,
+      "tasaExcedente": 0.09809968555842427
+     },
+     "estado": "cumple"
+    },
+    "C1_ingenuo": {
+     "candidatoId": 198,
+     "configuracion": "LGBM-L1 (con act.) ×1.00",
+     "modelo": "lgbm_l1",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.0,
+     "validacion": {
+      "tasaFaltante": 0.1644611026556364,
+      "tasaCaducidad": 0.010323086695098772,
+      "tasaInventarioFinal": 0.019782936710139993,
+      "tasaExcedente": 0.03010602340523877
+     },
+     "estado": "no cumple"
+    },
+    "C2": {
+     "candidatoId": 227,
+     "configuracion": "LGBM-q0.90 (con act.)",
+     "modelo": "lgbm_q0.90",
+     "variante": "con_actividad",
+     "tipo": "cuantil",
+     "cuantil": 0.9,
+     "k": 1.0,
+     "validacion": {
+      "tasaFaltante": 0.02948731015806075,
+      "tasaCaducidad": 0.07197735810072942,
+      "tasaInventarioFinal": 0.06768118735548888,
+      "tasaExcedente": 0.1396585454562183
+     },
+     "estado": "cumple"
+    },
+    "C3": {
+     "candidatoId": 151,
+     "configuracion": "LGBM-L2 (con act.) ×1.34",
+     "modelo": "lgbm_l2",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.34,
+     "validacion": {
+      "tasaFaltante": 0.04919819744757956,
+      "tasaCaducidad": 0.040508677794188354,
+      "tasaInventarioFinal": 0.055857702884980286,
+      "tasaExcedente": 0.09636638067916864
+     },
+     "estado": "cumple"
+    }
+   },
+   "caducidad": {
+    "C1": {
+     "candidatoId": 218,
+     "configuracion": "LGBM-L1 (con act.) ×1.40",
+     "modelo": "lgbm_l1",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.4,
+     "validacion": {
+      "tasaFaltante": 0.04934605219163831,
+      "tasaCaducidad": 0.03827297323808737,
+      "tasaInventarioFinal": 0.059826712320336914,
+      "tasaExcedente": 0.09809968555842427
+     },
+     "estado": "cumple"
+    },
+    "C1_ingenuo": {
+     "candidatoId": 198,
+     "configuracion": "LGBM-L1 (con act.) ×1.00",
+     "modelo": "lgbm_l1",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.0,
+     "validacion": {
+      "tasaFaltante": 0.1644611026556364,
+      "tasaCaducidad": 0.010323086695098772,
+      "tasaInventarioFinal": 0.019782936710139993,
+      "tasaExcedente": 0.03010602340523877
+     },
+     "estado": "no cumple"
+    },
+    "C2": {
+     "candidatoId": 227,
+     "configuracion": "LGBM-q0.90 (con act.)",
+     "modelo": "lgbm_q0.90",
+     "variante": "con_actividad",
+     "tipo": "cuantil",
+     "cuantil": 0.9,
+     "k": 1.0,
+     "validacion": {
+      "tasaFaltante": 0.02948731015806075,
+      "tasaCaducidad": 0.07197735810072942,
+      "tasaInventarioFinal": 0.06768118735548888,
+      "tasaExcedente": 0.1396585454562183
+     },
+     "estado": "cumple"
+    },
+    "C3": {
+     "candidatoId": 218,
+     "configuracion": "LGBM-L1 (con act.) ×1.40",
+     "modelo": "lgbm_l1",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.4,
+     "validacion": {
+      "tasaFaltante": 0.04934605219163831,
+      "tasaCaducidad": 0.03827297323808737,
+      "tasaInventarioFinal": 0.059826712320336914,
+      "tasaExcedente": 0.09809968555842427
+     },
+     "estado": "cumple"
+    }
+   }
+  },
+  "m3": {
+   "excedente": {
+    "C1": {
+     "candidatoId": 218,
+     "configuracion": "LGBM-L1 (con act.) ×1.40",
+     "modelo": "lgbm_l1",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.4,
+     "validacion": {
+      "tasaFaltante": 0.04998675698764576,
+      "tasaCaducidad": 0.007240674828194297,
+      "tasaInventarioFinal": 0.06295675209721102,
+      "tasaExcedente": 0.07019742692540532
+     },
+     "estado": "cumple"
+    },
+    "C1_ingenuo": {
+     "candidatoId": 198,
+     "configuracion": "LGBM-L1 (con act.) ×1.00",
+     "modelo": "lgbm_l1",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.0,
+     "validacion": {
+      "tasaFaltante": 0.16417751706276104,
+      "tasaCaducidad": 0.002225848889391087,
+      "tasaInventarioFinal": 0.02087092654628943,
+      "tasaExcedente": 0.023096775435680516
+     },
+     "estado": "no cumple"
+    },
+    "C2": {
+     "candidatoId": 227,
+     "configuracion": "LGBM-q0.90 (con act.)",
+     "modelo": "lgbm_q0.90",
+     "variante": "con_actividad",
+     "tipo": "cuantil",
+     "cuantil": 0.9,
+     "k": 1.0,
+     "validacion": {
+      "tasaFaltante": 0.028847205691631843,
+      "tasaCaducidad": 0.019752587429769517,
+      "tasaInventarioFinal": 0.07427972270535864,
+      "tasaExcedente": 0.09403231013512815
+     },
+     "estado": "cumple"
+    },
+    "C3": {
+     "candidatoId": 151,
+     "configuracion": "LGBM-L2 (con act.) ×1.34",
+     "modelo": "lgbm_l2",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.34,
+     "validacion": {
+      "tasaFaltante": 0.049164151733146394,
+      "tasaCaducidad": 0.00950570131490028,
+      "tasaInventarioFinal": 0.058966800938307355,
+      "tasaExcedente": 0.06847250225320764
+     },
+     "estado": "cumple"
+    }
+   },
+   "caducidad": {
+    "C1": {
+     "candidatoId": 218,
+     "configuracion": "LGBM-L1 (con act.) ×1.40",
+     "modelo": "lgbm_l1",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.4,
+     "validacion": {
+      "tasaFaltante": 0.04998675698764576,
+      "tasaCaducidad": 0.007240674828194297,
+      "tasaInventarioFinal": 0.06295675209721102,
+      "tasaExcedente": 0.07019742692540532
+     },
+     "estado": "cumple"
+    },
+    "C1_ingenuo": {
+     "candidatoId": 198,
+     "configuracion": "LGBM-L1 (con act.) ×1.00",
+     "modelo": "lgbm_l1",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.0,
+     "validacion": {
+      "tasaFaltante": 0.16417751706276104,
+      "tasaCaducidad": 0.002225848889391087,
+      "tasaInventarioFinal": 0.02087092654628943,
+      "tasaExcedente": 0.023096775435680516
+     },
+     "estado": "no cumple"
+    },
+    "C2": {
+     "candidatoId": 227,
+     "configuracion": "LGBM-q0.90 (con act.)",
+     "modelo": "lgbm_q0.90",
+     "variante": "con_actividad",
+     "tipo": "cuantil",
+     "cuantil": 0.9,
+     "k": 1.0,
+     "validacion": {
+      "tasaFaltante": 0.028847205691631843,
+      "tasaCaducidad": 0.019752587429769517,
+      "tasaInventarioFinal": 0.07427972270535864,
+      "tasaExcedente": 0.09403231013512815
+     },
+     "estado": "cumple"
+    },
+    "C3": {
+     "candidatoId": 218,
+     "configuracion": "LGBM-L1 (con act.) ×1.40",
+     "modelo": "lgbm_l1",
+     "variante": "con_actividad",
+     "tipo": "puntual",
+     "cuantil": null,
+     "k": 1.4,
+     "validacion": {
+      "tasaFaltante": 0.04998675698764576,
+      "tasaCaducidad": 0.007240674828194297,
+      "tasaInventarioFinal": 0.06295675209721102,
+      "tasaExcedente": 0.07019742692540532
+     },
+     "estado": "cumple"
+    }
+   }
+  }
+ },
+ "cambiaConCaducidadSola": {
+  "m1_C1": false,
+  "m1_C2": false,
+  "m1_C3": false,
+  "m2_C1": false,
+  "m2_C2": false,
+  "m2_C3": true,
+  "m3_C1": false,
+  "m3_C2": false,
+  "m3_C3": true
+ },
+ "reglasAdecuacionEval": {
+  "minSeriesConVentana": 200,
+  "minDiasEvaluacion": 600,
+  "maxSemiAnchoIC95Faltante": 0.015,
+  "replicasBootstrap": 1000,
+  "semillaBootstrap": 42,
+  "unidadRemuestreo": "series con al menos una ventana evaluable de la vida útil m en la semana de eval"
+ },
+ "protocoloEval": {
+  "modelosAReentrenar": [
+   {
+    "modelo": "lgbm_l1",
+    "variante": "con_actividad"
+   },
+   {
+    "modelo": "lgbm_l2",
+    "variante": "con_actividad"
+   },
+   {
+    "modelo": "lgbm_q0.75",
+    "variante": "con_actividad"
+   },
+   {
+    "modelo": "lgbm_q0.90",
+    "variante": "con_actividad"
+   },
+   {
+    "modelo": "lgbm_q0.95",
+    "variante": "con_actividad"
+   }
+  ],
+  "entrenamiento": "una vez, con todos los días objetivo de train con 28 días de historia (2024-04-25 a 2024-06-25); hiperparámetros con validación interna 2024-06-19 a 2024-06-25 (misma rejilla, parada temprana y reajuste que la etapa 3); LightGBM 4.6.0, semilla 42, deterministic=True",
+  "prediccion": "días 2024-06-26 a 2024-07-02 con el modelo fijo; variables hasta t-1 (pueden usar ventas y faltantes observados de días anteriores de eval); recorte en 0; reordenamiento de los tres cuantiles de la misma variante",
+  "calidadPronostico": "análisis principal (stock_hour6_22_cnt == 0) y complementario (todas las celdas de eval): WAPE, MAE y sesgo de la referencia y de los modelos puntuales congelados; pinball y cobertura de los cuantiles congelados; IC 95 % bootstrap por series",
+  "inventario": "por m: rachas de días consecutivos sin faltante registrado dentro de los 7 días de eval, longitud >= m + 2, inventario inicial cero, calentamiento m - 1, S_t = k * pronóstico, mismas reglas que en validación; tasas agregadas y por serie; IC 95 % bootstrap (1,000 réplicas, semilla 42) de las tasas y de las diferencias C3 - C1 y C3 - C2",
+  "etiquetasRestriccion": {
+   "cumple con margen": "límite superior del IC 95 % del faltante <= 5 %",
+   "incumple claramente": "límite inferior del IC 95 % del faltante > 5 %",
+   "indeterminado": "el IC 95 % contiene el 5 % (se informa la estimación puntual)"
+  },
+  "sinReajuste": "las selecciones no se modifican con los resultados de eval bajo ningún resultado"
+ },
+ "sustitutoSemanaEval": [
+  {
+   "m": 1,
+   "semana": 1,
+   "inicio": "2024-05-29",
+   "ventanas": 3418,
+   "series": 3333,
+   "diasEvaluacion": 15962,
+   "faltante_C1": 0.04332186996746407,
+   "semiancho_C1": 0.0040465965185204344,
+   "faltante_C2": 0.022795123095496507,
+   "semiancho_C2": 0.0020712340941124365,
+   "faltante_C3": 0.040839247085704626,
+   "semiancho_C3": 0.003225052970411743
+  },
+  {
+   "m": 1,
+   "semana": 2,
+   "inicio": "2024-06-05",
+   "ventanas": 3095,
+   "series": 3035,
+   "diasEvaluacion": 14219,
+   "faltante_C1": 0.05339251561149593,
+   "semiancho_C1": 0.004977976901172375,
+   "faltante_C2": 0.03541114787755505,
+   "semiancho_C2": 0.0036234613041612462,
+   "faltante_C3": 0.05460546799563568,
+   "semiancho_C3": 0.004786093949071948
+  },
+  {
+   "m": 1,
+   "semana": 3,
+   "inicio": "2024-06-12",
+   "ventanas": 2865,
+   "series": 2777,
+   "diasEvaluacion": 12682,
+   "faltante_C1": 0.048507279018698564,
+   "semiancho_C1": 0.004115792868294069,
+   "faltante_C2": 0.02506163746159289,
+   "semiancho_C2": 0.002752826325381175,
+   "faltante_C3": 0.04722136430051173,
+   "semiancho_C3": 0.0036013474722381353
+  },
+  {
+   "m": 1,
+   "semana": 4,
+   "inicio": "2024-06-19",
+   "ventanas": 2927,
+   "series": 2855,
+   "diasEvaluacion": 13340,
+   "faltante_C1": 0.0496575309486748,
+   "semiancho_C1": 0.0035976966859158598,
+   "faltante_C2": 0.034133714188398494,
+   "semiancho_C2": 0.0024463522996403565,
+   "faltante_C3": 0.05266489970004675,
+   "semiancho_C3": 0.0036135870872954397
+  },
+  {
+   "m": 2,
+   "semana": 1,
+   "inicio": "2024-05-29",
+   "ventanas": 2371,
+   "series": 2371,
+   "diasEvaluacion": 10450,
+   "faltante_C1": 0.043098487608055625,
+   "semiancho_C1": 0.004547406492041842,
+   "faltante_C2": 0.02248224059318316,
+   "semiancho_C2": 0.0024684776597502615,
+   "faltante_C3": 0.041131457116937005,
+   "semiancho_C3": 0.0038744075503802412
+  },
+  {
+   "m": 2,
+   "semana": 2,
+   "inicio": "2024-06-05",
+   "ventanas": 2078,
+   "series": 2078,
+   "diasEvaluacion": 9090,
+   "faltante_C1": 0.053285955354898676,
+   "semiancho_C1": 0.005504667809843218,
+   "faltante_C2": 0.036119196296585665,
+   "semiancho_C2": 0.004138785085547551,
+   "faltante_C3": 0.05495440278292445,
+   "semiancho_C3": 0.005398487391737015
+  },
+  {
+   "m": 2,
+   "semana": 3,
+   "inicio": "2024-06-12",
+   "ventanas": 1713,
+   "series": 1713,
+   "diasEvaluacion": 7513,
+   "faltante_C1": 0.05205298263746469,
+   "semiancho_C1": 0.0057880618380944035,
+   "faltante_C2": 0.02569513057402874,
+   "semiancho_C2": 0.0038075430842056113,
+   "faltante_C3": 0.04979829316408565,
+   "semiancho_C3": 0.005133598298933537
+  },
+  {
+   "m": 2,
+   "semana": 4,
+   "inicio": "2024-06-19",
+   "ventanas": 1897,
+   "series": 1897,
+   "diasEvaluacion": 8353,
+   "faltante_C1": 0.0474526359015443,
+   "semiancho_C1": 0.004636352092612275,
+   "faltante_C2": 0.030248507058928113,
+   "semiancho_C2": 0.002911862540126889,
+   "faltante_C3": 0.048365388117680416,
+   "semiancho_C3": 0.004367374832228918
+  },
+  {
+   "m": 3,
+   "semana": 1,
+   "inicio": "2024-05-29",
+   "ventanas": 1604,
+   "series": 1604,
+   "diasEvaluacion": 6545,
+   "faltante_C1": 0.04299991568260012,
+   "semiancho_C1": 0.005535905431029806,
+   "faltante_C2": 0.02134718272828243,
+   "semiancho_C2": 0.0031287212169185345,
+   "faltante_C3": 0.03989928107251771,
+   "semiancho_C3": 0.004842283544534729
+  },
+  {
+   "m": 3,
+   "semana": 2,
+   "inicio": "2024-06-05",
+   "ventanas": 1411,
+   "series": 1411,
+   "diasEvaluacion": 5678,
+   "faltante_C1": 0.05369019434493298,
+   "semiancho_C1": 0.007375140295737773,
+   "faltante_C2": 0.0372512760031144,
+   "semiancho_C2": 0.0050406950553582575,
+   "faltante_C3": 0.05609879968206557,
+   "semiancho_C3": 0.007097387830598104
+  },
+  {
+   "m": 3,
+   "semana": 3,
+   "inicio": "2024-06-12",
+   "ventanas": 1096,
+   "series": 1096,
+   "diasEvaluacion": 4566,
+   "faltante_C1": 0.05508305939622139,
+   "semiancho_C1": 0.007082874838808286,
+   "faltante_C2": 0.025921008329307906,
+   "semiancho_C2": 0.004568292206244676,
+   "faltante_C3": 0.051405861867337484,
+   "semiancho_C3": 0.00662353869211323
+  },
+  {
+   "m": 3,
+   "semana": 4,
+   "inicio": "2024-06-19",
+   "ventanas": 1229,
+   "series": 1229,
+   "diasEvaluacion": 5120,
+   "faltante_C1": 0.04513827851190014,
+   "semiancho_C1": 0.00552043417323712,
+   "faltante_C2": 0.026793171571515326,
+   "semiancho_C2": 0.003101863349366239,
+   "faltante_C3": 0.04563218882323954,
+   "semiancho_C3": 0.005125166527872569
+  }
+ ],
+ "semillas": {
+  "piloto": 42,
+  "lightgbm": 42,
+  "bootstrap": 42
+ },
+ "bootstrap": {
+  "replicas": 1000,
+  "unidad": "serie (validación: 4,998 series del piloto; eval: series con ventana de m)",
+  "intervalo": "percentil 95 %"
+ },
+ "archivosEntradaSHA256": {
+  "data/interim/03_predicciones_validacion.parquet": "71483a690d1ce825adb131730aec177f6bf0489f429da5b90eac78ef0d6d932e",
+  "data/interim/04_ventanas_simulacion.parquet": "763520af1ec5ae835f3917e93ab8841ac3453417e377f679ea43d8a039b188d0",
+  "src/simulacion.py": "dd385c779e250c03d1b716356c02ebacfa7bf743d29e9e8df48e2dccd0b99ebe",
+  "src/seleccion.py": "0bf151104023da3e9e6fad46087889a0f3d44f0c744e37b131be1db075bf52f1",
+  "src/evaluacion.py": "7f571a1f27cee7ec1248f4695d232a72bad4b62476599db208d7db574cf709b8",
+  "src/features.py": "de48bc309956ea5e66ef268eab5c3ef4f1d549dca6307de5dedf35c4321e85b4",
+  "src/modelos.py": "a933b9608247f1c70b291ba1f8f8848c93b569d7fe1aab169909daf3be49b70f"
+ }
+}

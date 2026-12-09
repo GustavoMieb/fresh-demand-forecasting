@@ -1,0 +1,19 @@
+m,modelo,comparacion,propReplicasKMenor,propReplicasKIgual,propReplicasKMayor
+1,lgbm_l1,corregido − original,1.0,0.0,0.0
+1,lgbm_l1,control − original,0.058,0.942,0.0
+1,lgbm_l1,corregido − control,1.0,0.0,0.0
+1,lgbm_l2,corregido − original,1.0,0.0,0.0
+1,lgbm_l2,control − original,0.078,0.921,0.001
+1,lgbm_l2,corregido − control,1.0,0.0,0.0
+2,lgbm_l1,corregido − original,1.0,0.0,0.0
+2,lgbm_l1,control − original,0.048,0.947,0.005
+2,lgbm_l1,corregido − control,1.0,0.0,0.0
+2,lgbm_l2,corregido − original,1.0,0.0,0.0
+2,lgbm_l2,control − original,0.138,0.861,0.001
+2,lgbm_l2,corregido − control,1.0,0.0,0.0
+3,lgbm_l1,corregido − original,1.0,0.0,0.0
+3,lgbm_l1,control − original,0.029,0.964,0.007
+3,lgbm_l1,corregido − control,1.0,0.0,0.0
+3,lgbm_l2,corregido − original,1.0,0.0,0.0
+3,lgbm_l2,control − original,0.119,0.88,0.001
+3,lgbm_l2,corregido − control,1.0,0.0,0.0

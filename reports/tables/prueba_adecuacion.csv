@@ -1,0 +1,4 @@
+m,seriesConVentana,cumpleSeries>=200,diasEvaluacion,cumpleDias>=600,semianchoPorPrecision,semianchoPorCuantil,semianchoPorDecision,cumpleSemiancho<=1.5pp,veredicto
+1,2952,True,13811,True,0.003979773928623798,0.00513092969377249,0.0038614885796760118,True,adecuada
+2,2046,True,8897,True,0.004560578097759862,0.0032320669960834107,0.0044213240858418,True,adecuada
+3,1312,True,5383,True,0.005669034119121258,0.004177262968175626,0.005376280989288631,True,adecuada

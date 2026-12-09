@@ -1,0 +1,88 @@
+tabla,archivoLaboratorio,difMax,ok,nota,filasEntrega,filasLaboratorio,filasComparadas,filasSinPar,columnasComparadas,filasRidge,difMaxRidge,textosDistintos,tolerancia,toleranciaRidge
+src/simulacion.py,src/simulacion.py,0.0,True,copia byte a byte (SHA256 idéntico),,,,,,,,,1e-09,0.0001
+src/seleccion.py,src/seleccion.py,0.0,True,copia byte a byte (SHA256 idéntico),,,,,,,,,1e-09,0.0001
+src/evaluacion.py,src/evaluacion.py,0.0,True,copia byte a byte (SHA256 idéntico),,,,,,,,,1e-09,0.0001
+src/features.py,src/features.py,0.0,True,copia byte a byte (SHA256 idéntico),,,,,,,,,1e-09,0.0001
+src/modelos.py,src/modelos.py,0.0,True,copia byte a byte (SHA256 idéntico),,,,,,,,,1e-09,0.0001
+src/datos.py,src/datos.py,0.0,True,copia byte a byte (SHA256 idéntico),,,,,,,,,1e-09,0.0001
+src/estilo.py,src/estilo.py,0.0,True,copia byte a byte (SHA256 idéntico),,,,,,,,,1e-09,0.0001
+src/comparacion.py,src/comparacion.py,0.0,True,copia byte a byte (SHA256 idéntico),,,,,,,,,1e-09,0.0001
+src/eda.py,src/eda.py,0.0,True,copia byte a byte (SHA256 idéntico),,,,,,,,,1e-09,0.0001
+reports/protocolo_prueba_final.md,reports/protocolo_eval.md,0.0,True,copia byte a byte (SHA256 idéntico),,,,,,,,,1e-09,0.0001
+reports/selecciones_congeladas.json,data/interim/05_selecciones_congeladas.json,0.0,True,copia byte a byte (SHA256 idéntico),,,,,,,,,1e-09,0.0001
+src/correccion.py,src/correccion.py,0.0,True,copia byte a byte (SHA256 idéntico),,,,,,,,,1e-09,0.0001
+reports/protocolo_prueba_secundaria.md,reports/protocolo_eval_07.md,0.0,True,copia byte a byte (SHA256 idéntico),,,,,,,,,1e-09,0.0001
+reports/configuraciones_historial_corregido.json,data/interim/07_configuraciones_corregidas.json,0.0,True,copia byte a byte (SHA256 idéntico),,,,,,,,,1e-09,0.0001
+reports/tables/datos_archivos.csv,reports/tables/archivos_raw.csv,0.0,True,,2.0,3.0,2.0,0.0,4.0,0.0,,0.0,1e-09,0.0001
+data/interim/piloto_series_semilla42.csv,data/interim/pilot_series_seed42.csv,0.0,True,,4998.0,4998.0,4998.0,0.0,1.0,0.0,,0.0,1e-09,0.0001
+reports/tables/eda_diccionario_variables.csv,reports/tables/06a_diccionario_variables.csv,0.0,True,usoEnModelos redactado sin referencias a notebooks internos; excluidas: usoEnModelos,38.0,38.0,38.0,0.0,4.0,0.0,,0.0,1e-09,0.0001
+reports/tables/eda_valores_nulos.csv,reports/tables/06a_valores_nulos.csv,0.0,True,,19.0,19.0,19.0,0.0,8.0,0.0,,0.0,1e-09,0.0001
+reports/tables/eda_atipicos_resumen.csv,reports/tables/06a_atipicos_resumen.csv,0.0,True,,14.0,14.0,14.0,0.0,2.0,0.0,,0.0,1e-09,0.0001
+reports/tables/eda_atipicos_contexto.csv,reports/tables/06a_atipicos_contexto.csv,0.0,True,,5.0,5.0,5.0,0.0,5.0,0.0,,0.0,1e-09,0.0001
+reports/tables/eda_atipicos_coherencia_horaria.csv,reports/tables/06a_atipicos_coherencia_horaria.csv,0.0,True,,2.0,2.0,2.0,0.0,5.0,0.0,,0.0,1e-09,0.0001
+reports/tables/eda_correlacion_spearman.csv,reports/tables/06a_correlacion_spearman.csv,0.0,True,,19.0,19.0,19.0,0.0,19.0,0.0,,0.0,1e-09,0.0001
+reports/tables/eda_correlacion_venta_variables.csv,reports/tables/06a_correlacion_venta_variables.csv,0.0,True,,25.0,25.0,25.0,0.0,6.0,0.0,,0.0,1e-09,0.0001
+reports/tables/eda_dias_con_faltante_resumen.csv,reports/tables/06a_dias_con_faltante_resumen.csv,0.0,True,,2.0,2.0,2.0,0.0,10.0,0.0,,0.0,1e-09,0.0001
+reports/tables/eda_dias_con_faltante_distribucion.csv,reports/tables/06a_dias_con_faltante_distribucion.csv,0.0,True,,20.0,20.0,20.0,0.0,3.0,0.0,,0.0,1e-09,0.0001
+reports/tables/eda_serie_ejemplo.csv,reports/tables/06a_serie_ejemplo.csv,0.0,True,,1.0,1.0,1.0,0.0,17.0,0.0,,0.0,1e-09,0.0001
+reports/tables/variables_calendario_cortes.csv,reports/tables/02_calendario_cortes.csv,0.0,True,,4.0,4.0,4.0,0.0,7.0,0.0,,0.0,1e-09,0.0001
+reports/tables/variables_definiciones.csv,reports/tables/03_variables.csv,0.0,True,,26.0,26.0,26.0,0.0,4.0,0.0,,0.0,1e-09,0.0001
+data/interim/predicciones_validacion.parquet,data/interim/03_predicciones_validacion.parquet + data/interim/06b_predicciones_validacion.parquet,4.551914400963142e-15,True,mayor diferencia en prediccion,2379048.0,2379048.0,2379048.0,0.0,8.0,279888.0,8.867798000833756e-06,0.0,1e-09,0.0001
+data/interim/predicciones_prueba.parquet,data/interim/05b_predicciones_eval.parquet + data/interim/06b_predicciones_eval.parquet,6.661338147750939e-16,True,"columnas solo en el laboratorio: elegibleComplementario, configuracion, nivelObjetivo; excluidas: serieCubierta; mayor diferencia en prediccion",314874.0,314874.0,314874.0,0.0,6.0,34986.0,0.0,0.0,1e-09,0.0001
+reports/tables/modelos_metricas_puntuales.csv,reports/tables/06b_metricas_puntuales.csv,4.996003610813204e-16,True,excluidas: nota; mayor diferencia en R2serieMediana,244.0,244.0,244.0,0.0,11.0,44.0,3.2966874716211514e-06,0.0,1e-09,0.0001
+reports/tables/modelos_metricas_cuantiles.csv,reports/tables/06b_metricas_cuantiles.csv,2.220446049250313e-16,True,excluidas: nota; mayor diferencia en sesgo,132.0,132.0,132.0,0.0,5.0,0.0,,0.0,1e-09,0.0001
+reports/tables/modelos_hiperparametros.csv,reports/tables/06b_hiperparametros.csv,1.1102230246251565e-16,True,mayor diferencia en perdidaValidacionInterna,72.0,72.0,72.0,0.0,3.0,9.0,2.1076266371045094e-07,0.0,1e-09,0.0001
+reports/tables/modelos_sobreajuste.csv,reports/tables/06b_sobreajuste.csv,3.0531133177191805e-16,True,excluidas: nota; mayor diferencia en R2serie_prueba,12.0,12.0,12.0,0.0,13.0,2.0,1.3976087641087709e-06,0.0,1e-09,0.0001
+reports/tables/modelos_ganador_por_metrica.csv,reports/tables/06b_ganador_por_metrica.csv,3.0531133177191805e-16,True,excluidas: nota; mayor diferencia en valorMejor,56.0,56.0,56.0,0.0,4.0,19.0,1.0318344539905766e-07,0.0,1e-09,0.0001
+reports/tables/modelos_bootstrap_diferencias.csv,reports/tables/06b_bootstrap_diferencias.csv,0.0,True,excluidas: nota,16.0,16.0,16.0,0.0,5.0,4.0,1.1593728799913494e-07,0.0,1e-09,0.0001
+reports/tables/modelos_residuales_resumen.csv,reports/tables/06b_residuales_resumen.csv,2.220446049250313e-16,True,excluidas: nota; mayor diferencia en p05,10.0,10.0,10.0,0.0,9.0,2.0,9.553482543944725e-07,0.0,1e-09,0.0001
+reports/tables/modelos_varianza_entre_series.csv,reports/tables/06b_varianza_entre_series.csv,0.0,True,,1.0,1.0,1.0,0.0,3.0,0.0,,0.0,1e-09,0.0001
+data/interim/ventanas_validacion.parquet,data/interim/04_ventanas_simulacion.parquet,0.0,True,,25702.0,25702.0,25702.0,0.0,12.0,0.0,,0.0,1e-09,0.0001
+reports/tables/inventario_cobertura_ventanas.csv,reports/tables/04_cobertura_ventanas.csv,0.0,True,,6.0,6.0,6.0,0.0,11.0,0.0,,0.0,1e-09,0.0001
+reports/tables/inventario_metricas_politicas.csv,reports/tables/04_metricas_politicas.csv,1.1102230246251565e-16,True,mayor diferencia en inventarioRelativo,165.0,165.0,165.0,0.0,20.0,42.0,1.3919434360687433e-07,0.0,1e-09,0.0001
+reports/tables/inventario_frontera_rejilla_fina.csv,reports/tables/04_frontera_rejilla_fina.csv + reports/tables/06b_frontera_rejilla_fina.csv,1.6653345369377348e-16,True,mayor diferencia en tasaMerma,1056.0,1056.0,1056.0,0.0,4.0,192.0,9.612387963375824e-08,0.0,1e-09,0.0001
+reports/tables/inventario_frontera_resumen.csv,reports/tables/06b_frontera_resumen.csv,4.989957550940367e-16,True,excluidas: fuente; mayor diferencia en kInterp5pct,33.0,33.0,33.0,0.0,10.0,6.0,1.7759638524303174e-07,0.0,1e-09,0.0001
+reports/tables/inventario_ranking_wape.csv,reports/tables/04_ranking_wape_vs_simulacion.csv,0.0,True,,21.0,21.0,21.0,0.0,9.0,6.0,1.1335156569966531e-07,0.0,1e-09,0.0001
+reports/tables/inventario_spearman_rankings.csv,reports/tables/04_spearman_rankings.csv,0.0,True,,18.0,18.0,18.0,0.0,1.0,0.0,,0.0,1e-09,0.0001
+reports/tables/seleccion_paso_pronostico.csv,reports/tables/05a_paso_pronostico.csv,2.220446049250313e-16,True,mayor diferencia en valor,13.0,13.0,13.0,0.0,3.0,2.0,4.888161081462172e-08,0.0,1e-09,0.0001
+reports/tables/seleccion_candidatos_validacion.csv,reports/tables/05a_candidatos_validacion.csv,8.326672684688674e-17,True,mayor diferencia en tasaExcedente,690.0,690.0,690.0,0.0,11.0,192.0,9.612387963375824e-08,0.0,1e-09,0.0001
+reports/tables/seleccion_selecciones.csv,reports/tables/05a_selecciones.csv,0.0,True,,24.0,24.0,24.0,0.0,11.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_metricas_puntuales.csv,reports/tables/05b_metricas_puntuales.csv,2.220446049250313e-16,True,mayor diferencia en WAPE_ic95Inf,6.0,6.0,6.0,0.0,16.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_metricas_cuantiles.csv,reports/tables/05b_metricas_cuantiles.csv,1.1102230246251565e-16,True,mayor diferencia en pinball_ic95Inf,6.0,6.0,6.0,0.0,12.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_ventanas.csv,reports/tables/05b_ventanas.csv,0.0,True,,3.0,3.0,3.0,0.0,9.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_inventario_tasas.csv,reports/tables/05b_inventario_tasas.csv,0.0,True,,12.0,12.0,12.0,0.0,17.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_inventario_diferencias.csv,reports/tables/05b_inventario_diferencias.csv,0.0,True,,24.0,24.0,24.0,0.0,7.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_adecuacion.csv,reports/tables/05b_adecuacion.csv,0.0,True,,3.0,3.0,3.0,0.0,9.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_cumplimiento_5pct.csv,reports/tables/05b_cumplimiento_5pct.csv,0.0,True,,12.0,12.0,12.0,0.0,8.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_por_serie.csv,reports/tables/05b_por_serie.csv,1.1102230246251565e-16,True,mayor diferencia en excedenteP90Series,12.0,12.0,12.0,0.0,12.0,0.0,,0.0,1e-09,0.0001
+data/interim/historial_corregido.parquet,data/interim/07_historial_corregido.parquet,0.0,True,,706943.0,706943.0,706943.0,0.0,6.0,0.0,,0.0,1e-09,0.0001
+data/interim/historial_predicciones_validacion.parquet,data/interim/07_predicciones_validacion.parquet,0.0,True,,839664.0,839664.0,839664.0,0.0,8.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_correccion_por_corte.csv,reports/tables/07_correccion_por_corte.csv,0.0,True,,8.0,8.0,8.0,0.0,17.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_validacion_correccion.csv,reports/tables/07_validacion_correccion.csv,0.0,True,,13.0,13.0,13.0,0.0,24.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_ajuste_elecciones.csv,reports/tables/07_ajuste_elecciones.csv,0.0,True,,24.0,24.0,24.0,0.0,7.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_metricas_pronostico.csv,reports/tables/07_metricas_pronostico.csv,1.1102230246251565e-16,True,mayor diferencia en sesgo,100.0,100.0,100.0,0.0,8.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_metricas_diferencias.csv,reports/tables/07_metricas_diferencias.csv,0.0,True,,36.0,36.0,36.0,0.0,4.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_selecciones_validacion.csv,reports/tables/07_selecciones_validacion.csv,0.0,True,,54.0,54.0,54.0,0.0,9.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_necesario_al_5pct.csv,reports/tables/07_necesario_al_5pct.csv,0.0,True,,18.0,18.0,18.0,0.0,15.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_necesario_al_5pct_diferencias.csv,reports/tables/07_necesario_al_5pct_diferencias.csv,0.0,True,,54.0,54.0,54.0,0.0,5.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_estabilidad_k.csv,reports/tables/07_estabilidad_k.csv,0.0,True,,18.0,18.0,18.0,0.0,3.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_bootstrap_selecciones.csv,reports/tables/07_bootstrap_selecciones.csv,1.1102230246251565e-16,True,mayor diferencia en ic95Sup,144.0,144.0,144.0,0.0,4.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_bootstrap_diferencias_selecciones.csv,reports/tables/07_bootstrap_diferencias_selecciones.csv,1.0007186052041206e-16,True,mayor diferencia en diferencia,96.0,96.0,96.0,0.0,4.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_q090_reordenamiento.csv,reports/tables/07_q090_reordenamiento.csv,9.71445146547012e-17,True,mayor diferencia en tasaFaltante,9.0,9.0,9.0,0.0,4.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_margen_y_sesgo.csv,reports/tables/07_margen_y_sesgo.csv,0.0,True,,18.0,18.0,18.0,0.0,6.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_sensibilidad_umbral_selecciones.csv,reports/tables/07_sensibilidad_umbral_selecciones.csv,0.0,True,,27.0,27.0,27.0,0.0,7.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_sensibilidad_umbral_bootstrap.csv,reports/tables/07_sensibilidad_umbral_bootstrap.csv,1.1102230246251565e-16,True,mayor diferencia en ic95Inf,54.0,54.0,54.0,0.0,3.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_sensibilidad_umbral_diferencias.csv,reports/tables/07_sensibilidad_umbral_diferencias.csv,1.0061396160665481e-16,True,mayor diferencia en ic95Inf,36.0,36.0,36.0,0.0,4.0,0.0,,0.0,1e-09,0.0001
+reports/tables/historial_sensibilidad_umbral_modelos.csv,reports/tables/07_sensibilidad_umbral_modelos.csv,8.326672684688674e-17,True,mayor diferencia en excedente,117.0,117.0,117.0,0.0,7.0,18.0,1.7556428738574326e-07,0.0,1e-09,0.0001
+reports/tables/historial_sensibilidad_umbral_resumen.csv,reports/tables/07_sensibilidad_umbral_resumen.csv,0.0,True,"columnas que agregan modelos con Ridge (tolerancia de Ridge): excedenteML_max, dispersionExcedenteML",9.0,9.0,9.0,0.0,10.0,0.0,5.91856461999718e-08,0.0,1e-09,0.0001
+data/interim/prueba_secundaria_predicciones.parquet,data/interim/07_eval_predicciones.parquet,0.0,True,,69972.0,69972.0,69972.0,0.0,8.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_secundaria_ajuste.csv,reports/tables/07_eval_ajuste.csv,0.0,True,"excluidas: nota, segAjuste",2.0,2.0,2.0,0.0,7.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_secundaria_metricas_pronostico.csv,reports/tables/07_eval_metricas_pronostico.csv,0.0,True,excluidas: nota,8.0,8.0,8.0,0.0,23.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_secundaria_metricas_diferencias.csv,reports/tables/07_eval_metricas_diferencias.csv,0.0,True,excluidas: nota,16.0,16.0,16.0,0.0,5.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_secundaria_inventario_tasas.csv,reports/tables/07_eval_inventario_tasas.csv,0.0,True,excluidas: nota,21.0,21.0,21.0,0.0,17.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_secundaria_inventario_diferencias.csv,reports/tables/07_eval_inventario_diferencias.csv,9.71445146547012e-17,True,excluidas: nota; mayor diferencia en diferenciaValidacion,36.0,36.0,36.0,0.0,7.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_secundaria_adecuacion.csv,reports/tables/07_eval_adecuacion.csv,0.0,True,excluidas: nota,3.0,3.0,3.0,0.0,5.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_secundaria_cumplimiento_5pct.csv,reports/tables/07_eval_cumplimiento_5pct.csv,0.0,True,excluidas: nota,9.0,9.0,9.0,0.0,7.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_secundaria_por_serie.csv,reports/tables/07_eval_por_serie.csv,0.0,True,excluidas: nota,21.0,21.0,21.0,0.0,5.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_secundaria_descriptivo_k.csv,reports/tables/07_eval_descriptivo_k.csv,0.0,True,excluidas: nota,6.0,6.0,6.0,0.0,12.0,0.0,,0.0,1e-09,0.0001
+reports/tables/prueba_secundaria_descriptivo_k_diferencias.csv,reports/tables/07_eval_descriptivo_k_diferencias.csv,0.0,True,,6.0,6.0,6.0,0.0,7.0,0.0,,0.0,1e-09,0.0001

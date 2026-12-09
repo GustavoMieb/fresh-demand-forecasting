@@ -1,0 +1,3 @@
+grupo,dias,medianaHorasConVenta,medianaPropHoraMaxima,propDiasConMas80PctEnUnaHora,difMaxSumaHorariaVsDiaria
+atípicos altos,6121,9.0,0.23809523809523808,0.008331971900016338,3.552713678800501e-15
+resto de días con venta > 0,424690,5.0,0.33333333333333337,0.057211142244931595,7.105427357601002e-15

@@ -1,0 +1,25 @@
+m,objetivo,criterio,candidatoId,configuracion,modelo,variante,cuantil,k,tasaFaltante,tasaCaducidad,tasaInventarioFinal,tasaExcedente,estado
+1,excedente,Por precisión,218,LGBM-L1 (con act.) ×1.40,lgbm_l1,con_actividad,,1.4,0.04950652448731168,0.4218733327883266,0.0,0.4218733327883266,cumple
+1,excedente,Mejor modelo tal cual (k = 1),198,LGBM-L1 (con act.) ×1.00,lgbm_l1,con_actividad,,1.0,0.16426547041208703,0.14452747634138446,0.0,0.14452747634138446,no cumple
+1,excedente,Por cuantil,227,LGBM-q0.90 (con act.),lgbm_q0.90,con_actividad,0.9,1.0,0.029877898264546322,0.5154650774242943,0.0,0.5154650774242943,cumple
+1,excedente,Por decisión,151,LGBM-L2 (con act.) ×1.34,lgbm_l2,con_actividad,,1.34,0.0497376807934342,0.4007094416947271,0.0,0.4007094416947271,cumple
+1,caducidad,Por precisión,218,LGBM-L1 (con act.) ×1.40,lgbm_l1,con_actividad,,1.4,0.04950652448731168,0.4218733327883266,0.0,0.4218733327883266,cumple
+1,caducidad,Mejor modelo tal cual (k = 1),198,LGBM-L1 (con act.) ×1.00,lgbm_l1,con_actividad,,1.0,0.16426547041208703,0.14452747634138446,0.0,0.14452747634138446,no cumple
+1,caducidad,Por cuantil,227,LGBM-q0.90 (con act.),lgbm_q0.90,con_actividad,0.9,1.0,0.029877898264546322,0.5154650774242943,0.0,0.5154650774242943,cumple
+1,caducidad,Por decisión,151,LGBM-L2 (con act.) ×1.34,lgbm_l2,con_actividad,,1.34,0.0497376807934342,0.4007094416947271,0.0,0.4007094416947271,cumple
+2,excedente,Por precisión,218,LGBM-L1 (con act.) ×1.40,lgbm_l1,con_actividad,,1.4,0.04934605219163831,0.03827297323808737,0.059826712320336914,0.09809968555842427,cumple
+2,excedente,Mejor modelo tal cual (k = 1),198,LGBM-L1 (con act.) ×1.00,lgbm_l1,con_actividad,,1.0,0.1644611026556364,0.010323086695098772,0.019782936710139993,0.03010602340523877,no cumple
+2,excedente,Por cuantil,227,LGBM-q0.90 (con act.),lgbm_q0.90,con_actividad,0.9,1.0,0.02948731015806075,0.07197735810072943,0.06768118735548888,0.1396585454562183,cumple
+2,excedente,Por decisión,151,LGBM-L2 (con act.) ×1.34,lgbm_l2,con_actividad,,1.34,0.04919819744757956,0.040508677794188354,0.055857702884980286,0.09636638067916864,cumple
+2,caducidad,Por precisión,218,LGBM-L1 (con act.) ×1.40,lgbm_l1,con_actividad,,1.4,0.04934605219163831,0.03827297323808737,0.059826712320336914,0.09809968555842427,cumple
+2,caducidad,Mejor modelo tal cual (k = 1),198,LGBM-L1 (con act.) ×1.00,lgbm_l1,con_actividad,,1.0,0.1644611026556364,0.010323086695098772,0.019782936710139993,0.03010602340523877,no cumple
+2,caducidad,Por cuantil,227,LGBM-q0.90 (con act.),lgbm_q0.90,con_actividad,0.9,1.0,0.02948731015806075,0.07197735810072943,0.06768118735548888,0.1396585454562183,cumple
+2,caducidad,Por decisión,218,LGBM-L1 (con act.) ×1.40,lgbm_l1,con_actividad,,1.4,0.04934605219163831,0.03827297323808737,0.059826712320336914,0.09809968555842427,cumple
+3,excedente,Por precisión,218,LGBM-L1 (con act.) ×1.40,lgbm_l1,con_actividad,,1.4,0.04998675698764576,0.007240674828194297,0.06295675209721102,0.07019742692540532,cumple
+3,excedente,Mejor modelo tal cual (k = 1),198,LGBM-L1 (con act.) ×1.00,lgbm_l1,con_actividad,,1.0,0.16417751706276104,0.002225848889391087,0.02087092654628943,0.023096775435680516,no cumple
+3,excedente,Por cuantil,227,LGBM-q0.90 (con act.),lgbm_q0.90,con_actividad,0.9,1.0,0.02884720569163184,0.019752587429769514,0.07427972270535865,0.09403231013512818,cumple
+3,excedente,Por decisión,151,LGBM-L2 (con act.) ×1.34,lgbm_l2,con_actividad,,1.34,0.049164151733146394,0.00950570131490028,0.058966800938307355,0.06847250225320764,cumple
+3,caducidad,Por precisión,218,LGBM-L1 (con act.) ×1.40,lgbm_l1,con_actividad,,1.4,0.04998675698764576,0.007240674828194297,0.06295675209721102,0.07019742692540532,cumple
+3,caducidad,Mejor modelo tal cual (k = 1),198,LGBM-L1 (con act.) ×1.00,lgbm_l1,con_actividad,,1.0,0.16417751706276104,0.002225848889391087,0.02087092654628943,0.023096775435680516,no cumple
+3,caducidad,Por cuantil,227,LGBM-q0.90 (con act.),lgbm_q0.90,con_actividad,0.9,1.0,0.02884720569163184,0.019752587429769514,0.07427972270535865,0.09403231013512818,cumple
+3,caducidad,Por decisión,218,LGBM-L1 (con act.) ×1.40,lgbm_l1,con_actividad,,1.4,0.04998675698764576,0.007240674828194297,0.06295675209721102,0.07019742692540532,cumple

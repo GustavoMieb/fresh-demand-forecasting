@@ -1,0 +1,3 @@
+modelo,num_leaves,min_data_in_leaf,nArboles,perdidaValidacionInterna,filasEntrenamiento,filasValidacionInterna,filasExcluidasSemanaInterna,segAjuste,nota
+lgbm_l1,15,100,168,0.34272248863527655,309876,19844,15142,19.49295712500316,análisis secundario posterior: la prueba ciega ya se había usado
+lgbm_q0.90,127,200,366,0.0945416417402165,309876,19844,15142,43.36632233400451,análisis secundario posterior: la prueba ciega ya se había usado

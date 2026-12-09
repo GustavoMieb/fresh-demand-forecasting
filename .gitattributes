@@ -1,0 +1,5 @@
+# Archivos congelados: el script verifica su SHA256, así que git no debe convertir sus finales de línea.
+reports/protocolo_prueba_final.md -text
+reports/protocolo_prueba_secundaria.md -text
+reports/selecciones_congeladas.json -text
+reports/configuraciones_historial_corregido.json -text

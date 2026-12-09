@@ -1,0 +1,27 @@
+variable,definicion,ultimoDiaUsado,fuente,variante
+saleLag1,Venta observada en t-1,t-1,sale_amount,ambas
+saleLag2,Venta observada en t-2,t-2,sale_amount,ambas
+saleLag3,Venta observada en t-3,t-3,sale_amount,ambas
+saleLag7,Venta observada en t-7,t-7,sale_amount,ambas
+saleLag14,Venta observada en t-14,t-14,sale_amount,ambas
+saleMean7,Media de la venta observada en t-7 ... t-1,t-1,sale_amount,ambas
+saleMean14,Media de la venta observada en t-14 ... t-1,t-1,sale_amount,ambas
+saleMean28,Media de la venta observada en t-28 ... t-1,t-1,sale_amount,ambas
+saleStd7,Desviación estándar de la venta observada en t-7 ... t-1,t-1,sale_amount,ambas
+saleStd28,Desviación estándar de la venta observada en t-28 ... t-1,t-1,sale_amount,ambas
+sameWeekdayMean4,"Media de la venta observada en t-7, t-14, ..., t-28 (mismo día de la semana)",t-7,sale_amount,ambas
+stockHoursLag1,Horas con faltante (6-22) en t-1,t-1,stock_hour6_22_cnt,ambas
+stockHoursLag7,Horas con faltante (6-22) en t-7,t-7,stock_hour6_22_cnt,ambas
+stockoutDayShare7,Proporción de días con faltante (stock_hour6_22_cnt > 0) en t-7 ... t-1,t-1,stock_hour6_22_cnt,ambas
+stockoutHourShare7,Proporción de horas 6-22 con faltante en t-7 ... t-1,t-1,stock_hour6_22_cnt,ambas
+stockoutDayShare28,Proporción de días con faltante (stock_hour6_22_cnt > 0) en t-28 ... t-1,t-1,stock_hour6_22_cnt,ambas
+stockoutHourShare28,Proporción de horas 6-22 con faltante en t-28 ... t-1,t-1,stock_hour6_22_cnt,ambas
+dayOfWeek,"Día de la semana de t (0 = lunes), deducido de la fecha",t (conocido de antemano),dt,ambas
+activity_flag,Indicador de actividad promocional de t (solo variante con actividad; supuesto: planificada y conocida),t (supuesto),activity_flag,solo con actividad
+store_id,Identificador fijo de la serie (categórica),fijo,store_id,ambas
+product_id,Identificador fijo de la serie (categórica),fijo,product_id,ambas
+city_id,Identificador fijo de la serie (categórica),fijo,city_id,ambas
+management_group_id,Identificador fijo de la serie (categórica),fijo,management_group_id,ambas
+first_category_id,Identificador fijo de la serie (categórica),fijo,first_category_id,ambas
+second_category_id,Identificador fijo de la serie (categórica),fijo,second_category_id,ambas
+third_category_id,Identificador fijo de la serie (categórica),fijo,third_category_id,ambas

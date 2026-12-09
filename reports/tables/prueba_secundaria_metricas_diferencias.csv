@@ -1,0 +1,17 @@
+analisis,modelo,metrica,diferencia,ic95Inf,ic95Sup,lectura,diferenciaValidacion,nota
+principal,lgbm_l1,MAE,0.005126266778871624,4.8358023872086044e-05,0.009533652690719409,distinguible bajo el bootstrap por series,,análisis secundario posterior: la prueba ciega ya se había usado
+principal,lgbm_l1,RMSE,-0.04791495553211944,-0.08157662895036563,-0.01688566426891778,distinguible bajo el bootstrap por series,-0.010655610826325379,análisis secundario posterior: la prueba ciega ya se había usado
+principal,lgbm_l1,R2,0.013689425576960512,0.005445815256665165,0.022004113928927597,distinguible bajo el bootstrap por series,,análisis secundario posterior: la prueba ciega ya se había usado
+principal,lgbm_l1,WAPE,0.004145652479504547,3.896488570155348e-05,0.007784198998012918,distinguible bajo el bootstrap por series,0.009749830566009532,análisis secundario posterior: la prueba ciega ya se había usado
+principal,lgbm_l1,sesgo,0.09856857613939957,0.09224074039556182,0.10383101522327964,distinguible bajo el bootstrap por series,0.10058814633091764,análisis secundario posterior: la prueba ciega ya se había usado
+principal,lgbm_q0.90,pinball,0.0024795078737912396,-0.0017207585025489662,0.005661303842156831,no distinguible de cero,,análisis secundario posterior: la prueba ciega ya se había usado
+principal,lgbm_q0.90,cobertura,0.04718666988650089,0.043246892331263824,0.05143193086532468,distinguible bajo el bootstrap por series,,análisis secundario posterior: la prueba ciega ya se había usado
+principal,lgbm_q0.90,sesgo,0.1735663392033372,0.1632828415632902,0.18388183766820568,distinguible bajo el bootstrap por series,,análisis secundario posterior: la prueba ciega ya se había usado
+complementario,lgbm_l1,MAE,0.029792633785784173,0.025395762968095655,0.03402157838702003,distinguible bajo el bootstrap por series,,análisis secundario posterior: la prueba ciega ya se había usado
+complementario,lgbm_l1,RMSE,0.03462509833417193,0.004809581550682762,0.0582360466336306,distinguible bajo el bootstrap por series,0.02703261312441707,análisis secundario posterior: la prueba ciega ya se había usado
+complementario,lgbm_l1,R2,-0.012930542000301748,-0.026271166872047377,-0.0017196319709061165,distinguible bajo el bootstrap por series,,análisis secundario posterior: la prueba ciega ya se había usado
+complementario,lgbm_l1,WAPE,0.024749945858675848,0.02094012341926525,0.028492393612531298,distinguible bajo el bootstrap por series,0.022346583349251214,análisis secundario posterior: la prueba ciega ya se había usado
+complementario,lgbm_l1,sesgo,0.13498663935339336,0.12759314008438957,0.14107150968263105,distinguible bajo el bootstrap por series,0.1316800923762036,análisis secundario posterior: la prueba ciega ya se había usado
+complementario,lgbm_q0.90,pinball,0.006295642692979178,0.0031866342227383397,0.00864029657872707,distinguible bajo el bootstrap por series,,análisis secundario posterior: la prueba ciega ya se había usado
+complementario,lgbm_q0.90,cobertura,0.06605499342594179,0.06273795232378661,0.06942777110844334,distinguible bajo el bootstrap por series,,análisis secundario posterior: la prueba ciega ya se había usado
+complementario,lgbm_q0.90,sesgo,0.22270536151299214,0.2123724527006091,0.2321669173118602,distinguible bajo el bootstrap por series,,análisis secundario posterior: la prueba ciega ya se había usado

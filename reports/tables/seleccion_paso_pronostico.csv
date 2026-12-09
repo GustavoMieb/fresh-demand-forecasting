@@ -1,0 +1,14 @@
+criterio,configuracion,metrica,valor,ganador
+Por precisión (WAPE),Referencia t−7,WAPE,0.4139409766455656,False
+Por precisión (WAPE),Ridge (sin act.),WAPE,0.3136526535977342,False
+Por precisión (WAPE),Ridge (con act.),WAPE,0.31216300056920265,False
+Por precisión (WAPE),LGBM-L2 (sin act.),WAPE,0.31386095674080056,False
+Por precisión (WAPE),LGBM-L2 (con act.),WAPE,0.30979062500207327,False
+Por precisión (WAPE),LGBM-L1 (sin act.),WAPE,0.3080900412437117,False
+Por precisión (WAPE),LGBM-L1 (con act.),WAPE,0.3046292360032611,True
+"Por cuantil (pinball, tau = 0.75)",LGBM-q0.75 (sin act.),pinball,0.14080742936612717,False
+"Por cuantil (pinball, tau = 0.75)",LGBM-q0.75 (con act.),pinball,0.1387997453321485,True
+"Por cuantil (pinball, tau = 0.90)",LGBM-q0.90 (sin act.),pinball,0.08622778221180653,False
+"Por cuantil (pinball, tau = 0.90)",LGBM-q0.90 (con act.),pinball,0.08419622722216615,True
+"Por cuantil (pinball, tau = 0.95)",LGBM-q0.95 (sin act.),pinball,0.05460528879142799,False
+"Por cuantil (pinball, tau = 0.95)",LGBM-q0.95 (con act.),pinball,0.0531466477782642,True

@@ -1,0 +1,19 @@
+m,grupo,comparacion,spearman
+1,puntuales (7),WAPE vs tasaFaltante,0.10714285714285716
+1,puntuales (7),WAPE vs tasaMerma,0.8214285714285715
+1,puntuales (7),WAPE vs faltante+merma (suma sin pesos),1.0
+1,todas las base (13),WAPE vs tasaFaltante,-0.7307692307692307
+1,todas las base (13),WAPE vs tasaMerma,0.9505494505494506
+1,todas las base (13),WAPE vs faltante+merma (suma sin pesos),1.0
+2,puntuales (7),WAPE vs tasaFaltante,0.03571428571428572
+2,puntuales (7),WAPE vs tasaMerma,0.9642857142857145
+2,puntuales (7),WAPE vs faltante+merma (suma sin pesos),0.28571428571428575
+2,todas las base (13),WAPE vs tasaFaltante,-0.7417582417582418
+2,todas las base (13),WAPE vs tasaMerma,0.9780219780219779
+2,todas las base (13),WAPE vs faltante+merma (suma sin pesos),-0.510989010989011
+3,puntuales (7),WAPE vs tasaFaltante,0.03571428571428572
+3,puntuales (7),WAPE vs tasaMerma,0.8928571428571429
+3,puntuales (7),WAPE vs faltante+merma (suma sin pesos),0.1785714285714286
+3,todas las base (13),WAPE vs tasaFaltante,-0.7417582417582418
+3,todas las base (13),WAPE vs tasaMerma,0.9835164835164836
+3,todas las base (13),WAPE vs faltante+merma (suma sin pesos),-0.6813186813186813
